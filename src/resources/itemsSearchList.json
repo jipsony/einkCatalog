@@ -1,6 +1,16 @@
 {
   "unsorted": [
     {
+      "id": "eegoread-a4-lite",
+      "fullName": "Eegoread A4 Lite",
+      "s": "2026"
+    },
+    {
+      "id": "eegoread-a4",
+      "fullName": "Eegoread A4",
+      "s": "2026"
+    },
+    {
       "id": "metalio-e-ink-4-plus",
       "fullName": "Metalio E Ink 4 Plus",
       "s": "2026"
@@ -1406,6 +1416,14 @@
       "s": "2007"
     },
     {
+      "id": "Eegoread",
+      "fullName": "Eegoread",
+      "specialType": "link",
+      "link": "/e-readers/brands/Eegoread",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "Metalio",
       "fullName": "Metalio",
       "specialType": "link",
@@ -2250,6 +2268,24 @@
     {
       "id": "durobo-krono",
       "fullName": "DuRoBo Krono",
+      "s": "2026"
+    },
+    {
+      "id": "Eegoread",
+      "fullName": "Eegoread",
+      "specialType": "link",
+      "link": "/e-readers/brands/Eegoread",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "eegoread-a4",
+      "fullName": "Eegoread A4",
+      "s": "2026"
+    },
+    {
+      "id": "eegoread-a4-lite",
+      "fullName": "Eegoread A4 Lite",
       "s": "2026"
     },
     {

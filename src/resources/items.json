@@ -1,5 +1,198 @@
 [
   {
+    "id": "eegoread-a4-lite",
+    "brand": "Eegoread",
+    "name": "Eegoread A4 Lite",
+    "fullName": "Eegoread A4 Lite",
+    "releaseDate": "2026 / 07",
+    "price": 65.99,
+    "screenSize": 3.98,
+    "resolution": "552 x 768",
+    "screenType": "E Ink",
+    "operatingSystem": "Custom",
+    "androidVersion": null,
+    "dimensions": "68.1 x 99.2 x 7.9",
+    "weight": 78,
+    "cpu": "0.24 GHz | 2 cores",
+    "storage": "16 GB ",
+    "ram": "8.512 MB",
+    "battery": "2000 mAh",
+    "aspectRatio": "~11:16",
+    "screenLight": false,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": false,
+    "browser": false,
+    "textToSpeech": false,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": false,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": false,
+    "email": false,
+    "availability": "Available",
+    "bookStore": false,
+    "libby": false,
+    "dimensionsH": 99.2,
+    "dimensionsL": 68.1,
+    "dimensionsW": 7.9,
+    "pixelDensity": 238,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Budget",
+    "sizeCategory": "Compact",
+    "categories": [
+      "Budget",
+      "Compact",
+      "For Reading"
+    ],
+    "rating": 0.466,
+    "similar": [
+      "eegoread-a4",
+      "boox-picco",
+      "xteink-x3",
+      "xteink-x4-pro",
+      "kindle-2024",
+      "xteink-x4"
+    ],
+    "pros": [
+      {
+        "text": "Very affordable"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 2000 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Compact and pocketable, easy to carry everywhere"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No front light, requires external lighting to read in the dark"
+      },
+      {
+        "text": "3.98\" screen may be too small for some"
+      }
+    ]
+  },
+  {
+    "id": "eegoread-a4",
+    "brand": "Eegoread",
+    "name": "Eegoread A4",
+    "fullName": "Eegoread A4",
+    "releaseDate": "2026 / 07",
+    "price": 85.99,
+    "screenSize": 3.98,
+    "resolution": "552 x 768",
+    "screenType": "E Ink",
+    "operatingSystem": "Custom",
+    "androidVersion": null,
+    "dimensions": "68.1 x 99.2 x 7.9",
+    "weight": 84,
+    "cpu": "0.24 GHz | 2 cores",
+    "storage": "16 GB ",
+    "ram": "8.512 MB",
+    "battery": "2000 mAh",
+    "aspectRatio": "~11:16",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": false,
+    "browser": false,
+    "textToSpeech": false,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": false,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": false,
+    "email": false,
+    "availability": "Available",
+    "bookStore": false,
+    "libby": false,
+    "dimensionsH": 99.2,
+    "dimensionsL": 68.1,
+    "dimensionsW": 7.9,
+    "pixelDensity": 238,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Budget",
+    "sizeCategory": "Compact",
+    "categories": [
+      "Budget",
+      "Compact",
+      "For Reading"
+    ],
+    "rating": 0.528,
+    "similar": [
+      "eegoread-a4-lite",
+      "boox-picco",
+      "xteink-x3",
+      "xteink-x4-pro",
+      "kindle-2024",
+      "xteink-x4"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 2000 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Small form factor makes it very portable"
+      },
+      {
+        "text": "Front light lets you read comfortably in the dark"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "3.98\" screen may be too small for some"
+      }
+    ]
+  },
+  {
     "id": "metalio-e-ink-4-plus",
     "brand": "Metalio",
     "name": "Metalio E Ink 4 Plus",
@@ -1593,10 +1786,10 @@
     "similar": [
       "xteink-x4-pro",
       "xteink-x3",
-      "famue-bf01",
-      "metalio-e-ink-4",
-      "xteink-x4",
-      "kindle-2024"
+      "eegoread-a4",
+      "eegoread-a4-lite",
+      "kindle-2024",
+      "xteink-x4"
     ],
     "pros": [
       {
@@ -1692,8 +1885,8 @@
       "xteink-x3",
       "xteink-x4",
       "boox-picco",
-      "famue-bf01",
-      "m5stack-papers3",
+      "eegoread-a4",
+      "eegoread-a4-lite",
       "kindle-2024"
     ],
     "pros": [
@@ -3184,7 +3377,7 @@
       "famue-bf01",
       "boox-picco",
       "xteink-x4",
-      "m5stack-papers3",
+      "eegoread-a4",
       "kindle-2024"
     ],
     "pros": [
@@ -8099,7 +8292,7 @@
       "m5stack-papers3",
       "famue-bf01",
       "metalio-e-ink-4",
-      "xteink-x3",
+      "eegoread-a4",
       "boox-palma",
       "xteink-x4"
     ],
