@@ -1,6 +1,30 @@
 {
   "unsorted": [
     {
+      "id": "metalio-e-ink-4-plus",
+      "fullName": "Metalio E Ink 4 Plus"
+    },
+    {
+      "id": "metalio-e-ink-4",
+      "fullName": "Metalio E-Ink 4"
+    },
+    {
+      "id": "pocketbook-verta-color",
+      "fullName": "PocketBook Verta Color"
+    },
+    {
+      "id": "pocketbook-verta",
+      "fullName": "PocketBook Verta"
+    },
+    {
+      "id": "pocketbook-inkpad-eo-2",
+      "fullName": "PocketBook InkPad Eo 2"
+    },
+    {
+      "id": "pocketbook-q",
+      "fullName": "PocketBook Q"
+    },
+    {
       "id": "remarkable-paper-pure",
       "fullName": "reMarkable Paper Pure"
     },
@@ -1101,6 +1125,22 @@
       "fullName": "Kindle 1"
     },
     {
+      "id": "Metalio",
+      "fullName": "Metalio",
+      "specialType": "link",
+      "link": "/e-readers/brands/Metalio",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "PocketBook",
+      "fullName": "PocketBook",
+      "specialType": "link",
+      "link": "/e-readers/brands/PocketBook",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "reMarkable",
       "fullName": "reMarkable",
       "specialType": "link",
@@ -1129,14 +1169,6 @@
       "fullName": "Xteink",
       "specialType": "link",
       "link": "/e-readers/brands/Xteink",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "PocketBook",
-      "fullName": "PocketBook",
-      "specialType": "link",
-      "link": "/e-readers/brands/PocketBook",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -2371,6 +2403,22 @@
       "fullName": "Meebook P78 Pro"
     },
     {
+      "id": "Metalio",
+      "fullName": "Metalio",
+      "specialType": "link",
+      "link": "/e-readers/brands/Metalio",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "metalio-e-ink-4-plus",
+      "fullName": "Metalio E Ink 4 Plus"
+    },
+    {
+      "id": "metalio-e-ink-4",
+      "fullName": "Metalio E-Ink 4"
+    },
+    {
       "id": "Moaan",
       "fullName": "Moaan",
       "specialType": "link",
@@ -2619,6 +2667,10 @@
       "fullName": "PocketBook InkPad Eo"
     },
     {
+      "id": "pocketbook-inkpad-eo-2",
+      "fullName": "PocketBook InkPad Eo 2"
+    },
+    {
       "id": "pocketbook-inkpad-lite",
       "fullName": "PocketBook InkPad Lite"
     },
@@ -2629,6 +2681,10 @@
     {
       "id": "pocketbook-inkpad-x-pro",
       "fullName": "PocketBook InkPad X Pro"
+    },
+    {
+      "id": "pocketbook-q",
+      "fullName": "PocketBook Q"
     },
     {
       "id": "pocketbook-verse",
@@ -2645,6 +2701,14 @@
     {
       "id": "pocketbook-verse-pro-color",
       "fullName": "PocketBook Verse Pro Color"
+    },
+    {
+      "id": "pocketbook-verta",
+      "fullName": "PocketBook Verta"
+    },
+    {
+      "id": "pocketbook-verta-color",
+      "fullName": "PocketBook Verta Color"
     },
     {
       "id": "Ratta",

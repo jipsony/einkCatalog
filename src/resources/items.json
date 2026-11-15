@@ -1,5 +1,588 @@
 [
   {
+    "id": "metalio-e-ink-4-plus",
+    "brand": "Metalio",
+    "name": "Metalio E Ink 4 Plus",
+    "fullName": "Metalio E Ink 4 Plus",
+    "releaseDate": "2026 / 10",
+    "price": 109.99,
+    "screenSize": 4.7,
+    "resolution": "684 x 1216",
+    "screenType": "E Ink",
+    "operatingSystem": "Custom",
+    "androidVersion": null,
+    "dimensions": "71 x 122 x 7.8",
+    "weight": 110,
+    "cpu": "0.32 GHz | 2 cores",
+    "storage": "16 GB ",
+    "ram": "16 MB",
+    "battery": "2000 mAh",
+    "aspectRatio": "9:16",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": "?",
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": true,
+    "speakers": true,
+    "microphone": true,
+    "browser": false,
+    "textToSpeech": "?",
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": false,
+    "email": false,
+    "availability": "Available",
+    "bookStore": false,
+    "libby": false,
+    "dimensionsH": 122,
+    "dimensionsL": 71,
+    "dimensionsW": 7.8,
+    "pixelDensity": 297,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Compact",
+    "categories": [
+      "Mid-Range",
+      "Compact",
+      "For Reading",
+      "Phone-Like"
+    ],
+    "rating": 0.582,
+    "similar": [
+      "metalio-e-ink-4",
+      "m5stack-papers3",
+      "famue-bf07",
+      "obook-5",
+      "durobo-krono",
+      "boox-palma-2"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 2000 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Compact and pocketable, easy to carry everywhere"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "4.7\" screen may be too small for some"
+      }
+    ]
+  },
+  {
+    "id": "metalio-e-ink-4",
+    "brand": "Metalio",
+    "name": "Metalio E-Ink 4",
+    "fullName": "Metalio E-Ink 4",
+    "releaseDate": "2026 / 10",
+    "price": 90,
+    "screenSize": 3.97,
+    "resolution": "400 x 800",
+    "screenType": "E Ink",
+    "operatingSystem": "Custom",
+    "androidVersion": null,
+    "dimensions": "63.7 x 107 x 6.7",
+    "weight": 78,
+    "cpu": "0.24 GHz | 2 cores",
+    "storage": "16 GB ",
+    "ram": null,
+    "battery": "1000 mAh",
+    "aspectRatio": "1:2",
+    "screenLight": false,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": "?",
+    "wifi": true,
+    "bluetooth": "?",
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": true,
+    "speakers": true,
+    "microphone": true,
+    "browser": false,
+    "textToSpeech": "?",
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": "?",
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": false,
+    "email": false,
+    "availability": "Available",
+    "bookStore": false,
+    "libby": false,
+    "dimensionsH": 107,
+    "dimensionsL": 63.7,
+    "dimensionsW": 6.7,
+    "pixelDensity": 225,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "?",
+    "priceCategory": "Budget",
+    "sizeCategory": "Compact",
+    "categories": [
+      "Budget",
+      "Compact",
+      "For Reading",
+      "Phone-Like"
+    ],
+    "rating": 0.432,
+    "similar": [
+      "m5stack-papers3",
+      "boox-picco",
+      "famue-bf07",
+      "metalio-e-ink-4-plus",
+      "boox-palma-2",
+      "xteink-x4"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Small form factor makes it very portable"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No front light, requires external lighting to read in the dark"
+      },
+      {
+        "text": "3.97\" screen may be too small for some"
+      },
+      {
+        "text": "No Bluetooth, can't connect wireless headphones for audiobooks"
+      }
+    ]
+  },
+  {
+    "id": "pocketbook-verta-color",
+    "brand": "PocketBook",
+    "name": "PocketBook Verta Color",
+    "fullName": "PocketBook Verta Color",
+    "releaseDate": "2026 / 11",
+    "price": 179,
+    "screenSize": 6,
+    "resolution": "1072 x 1448",
+    "screenType": "E Ink Kaleido 3",
+    "operatingSystem": "Linux",
+    "androidVersion": null,
+    "dimensions": "107.5 x 154 x 7",
+    "weight": 140,
+    "cpu": "1.8 GHz | 4 cores",
+    "storage": "16 GB",
+    "ram": "1 GB",
+    "battery": "1500 mAh",
+    "aspectRatio": "~3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": true,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": false,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": false,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": true,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": false,
+    "availability": "Upcoming",
+    "bookStore": true,
+    "libby": false,
+    "dimensionsH": 154,
+    "dimensionsL": 107.5,
+    "dimensionsW": 7,
+    "pixelDensity": 300,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Mid-Range",
+      "Medium",
+      "For Reading",
+      "Kindle Alternative"
+    ],
+    "rating": 0.687,
+    "similar": [
+      "pocketbook-inkpad-color-3",
+      "pocketbook-era-color",
+      "pocketbook-verta",
+      "pocketbook-verse-pro-color",
+      "pocketbook-verse-pro",
+      "vivlio-light-hd-color"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 300 PPI screen"
+      },
+      {
+        "text": "Color screen is great for comics, magazines, and illustrated books"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Good 1500 mAh battery for everyday use"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No expandable storage"
+      }
+    ]
+  },
+  {
+    "id": "pocketbook-verta",
+    "brand": "PocketBook",
+    "name": "PocketBook Verta",
+    "fullName": "PocketBook Verta",
+    "releaseDate": "2026 / 11",
+    "price": 169,
+    "screenSize": 6,
+    "resolution": "1072 x 1448",
+    "screenType": "E Ink Carta 1300",
+    "operatingSystem": "Linux",
+    "androidVersion": null,
+    "dimensions": "107.5 x 154 x 7",
+    "weight": 140,
+    "cpu": "1.8 GHz | 4 cores",
+    "storage": "16 GB",
+    "ram": "1 GB",
+    "battery": "1500 mAh",
+    "aspectRatio": "~3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": false,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": false,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": true,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": false,
+    "availability": "Upcoming",
+    "bookStore": true,
+    "libby": false,
+    "dimensionsH": 154,
+    "dimensionsL": 107.5,
+    "dimensionsW": 7,
+    "pixelDensity": 300,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Mid-Range",
+      "Medium",
+      "For Reading",
+      "Kindle Alternative"
+    ],
+    "rating": 0.653,
+    "similar": [
+      "pocketbook-era-lite",
+      "pocketbook-verta-color",
+      "pocketbook-era",
+      "pocketbook-verse-pro-color",
+      "pocketbook-verse-pro",
+      "tolino-shine-5"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 300 PPI screen"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Good 1500 mAh battery for everyday use"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No expandable storage"
+      }
+    ]
+  },
+  {
+    "id": "pocketbook-inkpad-eo-2",
+    "brand": "PocketBook",
+    "name": "PocketBook InkPad Eo 2",
+    "fullName": "PocketBook InkPad Eo 2",
+    "releaseDate": "2026 / 10",
+    "price": 439,
+    "screenSize": 10.3,
+    "resolution": "1860 x 2480",
+    "screenType": "E Ink Kaleido 3",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": "191 x 225.6 x 7",
+    "weight": 470,
+    "cpu": "2.3 GHz | 8 cores",
+    "storage": "64 GB",
+    "ram": "4 GB",
+    "battery": "4900 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": true,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": false,
+    "automaticRotation": true,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 225.6,
+    "dimensionsL": 191,
+    "dimensionsW": 7,
+    "pixelDensity": 301,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.737,
+    "similar": [
+      "pocketbook-inkpad-eo",
+      "pocketbook-color-note",
+      "boox-note-air-3-c",
+      "boox-note-air-5-c",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 301 PPI screen"
+      },
+      {
+        "text": "Color screen is great for comics, magazines, and illustrated books"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 4900 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Large 10.3\" screen, ideal for PDFs and comics"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No physical page turn buttons, all navigation is done via the touchscreen"
+      },
+      {
+        "text": "Heavy device at 470g"
+      }
+    ]
+  },
+  {
+    "id": "pocketbook-q",
+    "brand": "PocketBook",
+    "name": "PocketBook Q",
+    "fullName": "PocketBook Q",
+    "releaseDate": "2026 / 11",
+    "price": 199,
+    "screenSize": 5.84,
+    "resolution": "788 x 1576",
+    "screenType": "E Ink Carta 1300",
+    "operatingSystem": "Linux",
+    "androidVersion": null,
+    "dimensions": "75.8 x 154 x 6.5",
+    "weight": 130,
+    "cpu": "1.8 GHz | 4 cores",
+    "storage": "32 GB",
+    "ram": "1 GB",
+    "battery": "1550 mAh",
+    "aspectRatio": "1:2",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": "?",
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": false,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": false,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": true,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": false,
+    "availability": "Upcoming",
+    "bookStore": true,
+    "libby": false,
+    "dimensionsH": 154,
+    "dimensionsL": 75.8,
+    "dimensionsW": 6.5,
+    "pixelDensity": 302,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Mid-Range",
+      "Medium",
+      "For Reading",
+      "Phone-Like"
+    ],
+    "rating": 0.639,
+    "similar": [
+      "pocketbook-inkpad-lite",
+      "pocketbook-verta",
+      "pocketbook-basic-lux-3",
+      "boox-palma",
+      "boox-palma-2",
+      "hisense-touch"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 302 PPI screen"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Good 1550 mAh battery for everyday use"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Slim design at only 6.5mm thick"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No expandable storage"
+      }
+    ]
+  },
+  {
     "id": "remarkable-paper-pure",
     "brand": "reMarkable",
     "name": "reMarkable Paper Pure",
@@ -466,7 +1049,7 @@
   {
     "id": "kindle-aluminum-2026",
     "brand": "Kindle",
-    "name": "Kindle aluminum 2026",
+    "name": "Kindle Aluminum 2026",
     "fullName": "Kindle aluminum 2026",
     "releaseDate": "2026 / 10",
     "price": 189.99,
@@ -1011,8 +1594,8 @@
       "xteink-x4-pro",
       "xteink-x3",
       "famue-bf01",
+      "metalio-e-ink-4",
       "xteink-x4",
-      "famue-bf07",
       "kindle-2024"
     ],
     "pros": [
@@ -1613,12 +2196,12 @@
     ],
     "rating": 0.653,
     "similar": [
+      "pocketbook-verta",
       "pocketbook-era",
       "pocketbook-inkpad-4",
-      "pocketbook-era-color",
+      "pocketbook-verse-pro-color",
       "tolino-shine-5",
-      "pocketbook-verse-pro",
-      "pocketbook-verse-pro-color"
+      "pocketbook-verse-pro"
     ],
     "pros": [
       {
@@ -1709,8 +2292,8 @@
     "similar": [
       "pocketbook-era-lite",
       "meebook-p10-pro",
+      "pocketbook-verta",
       "pocketbook-inkpad-4",
-      "bookeen-nota",
       "boox-go-103",
       "pocketbook-verse-pro"
     ],
@@ -3906,7 +4489,7 @@
       "boox-note-air-6-c",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c",
-      "musnap-aura-c"
+      "pocketbook-inkpad-eo-2"
     ],
     "pros": [
       {
@@ -7039,11 +7622,11 @@
     ],
     "rating": 0.505,
     "similar": [
+      "metalio-e-ink-4-plus",
       "xteink-x4-pro",
       "boox-picco",
       "xteink-x4",
       "famue-bf01",
-      "xteink-x3",
       "kindle-2024"
     ],
     "pros": [
@@ -7515,8 +8098,8 @@
     "similar": [
       "m5stack-papers3",
       "famue-bf01",
+      "metalio-e-ink-4",
       "xteink-x3",
-      "xteink-x4-pro",
       "boox-palma",
       "xteink-x4"
     ],
@@ -7716,9 +8299,9 @@
     "rating": 0.423,
     "similar": [
       "famue-bf07",
+      "metalio-e-ink-4",
       "xteink-x3",
       "famue-bf01",
-      "xteink-x4-pro",
       "boox-palma",
       "xteink-x4"
     ],
@@ -9185,7 +9768,7 @@
       "boox-note-air-5-c",
       "boox-tab-ultra-c",
       "kindle-scribe-2024",
-      "bigme-b1051c-lite"
+      "pocketbook-inkpad-eo-2"
     ],
     "pros": [
       {
@@ -9694,9 +10277,9 @@
     "rating": 0.724,
     "similar": [
       "pocketbook-inkpad-eo",
+      "pocketbook-inkpad-eo-2",
       "boox-note-air-6-c",
       "boox-tab-ultra-c",
-      "bigme-b1051c-lite",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c"
     ],
@@ -9800,9 +10383,9 @@
     "rating": 0.73,
     "similar": [
       "pocketbook-color-note",
+      "pocketbook-inkpad-eo-2",
       "boox-tab-ultra-c",
       "boox-note-air-6-c",
-      "bigme-b1051c-lite",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c"
     ],
@@ -9904,12 +10487,12 @@
     ],
     "rating": 0.711,
     "similar": [
+      "pocketbook-verta-color",
       "pocketbook-verse-pro-color",
       "pocketbook-inkpad-color-3",
       "pocketbook-inkpad-color",
-      "pocketbook-inkpad-color-2",
-      "vivlio-light-hd-color",
-      "pocketbook-verse-pro"
+      "pocketbook-verse-pro",
+      "vivlio-light-hd-color"
     ],
     "pros": [
       {
@@ -10003,10 +10586,10 @@
     "rating": 0.717,
     "similar": [
       "pocketbook-era-color",
+      "pocketbook-verta-color",
       "pocketbook-verse-pro",
       "vivlio-light-hd-color",
       "pocketbook-inkpad-color-3",
-      "pocketbook-inkpad-color",
       "kobo-libra-colour"
     ],
     "pros": [
@@ -11627,7 +12210,7 @@
       "tolino-shine-color",
       "vivlio-light-hd",
       "pocketbook-era-lite",
-      "boox-go-6",
+      "pocketbook-verta",
       "pocketbook-verse-pro",
       "kobo-clara-bw"
     ],
@@ -13491,7 +14074,7 @@
       "boox-note-air-5-c",
       "boox-tab-ultra-c",
       "kindle-scribe-2024",
-      "bigme-guoyue-k3-color"
+      "pocketbook-inkpad-eo-2"
     ],
     "pros": [
       {
@@ -14681,11 +15264,11 @@
     "rating": 0.64,
     "similar": [
       "pocketbook-verse-pro-color",
+      "pocketbook-verta",
       "pocketbook-era",
       "pocketbook-era-lite",
-      "pocketbook-inkpad-4",
-      "vivlio-light-hd",
-      "boox-page"
+      "boox-page",
+      "vivlio-light-hd"
     ],
     "pros": [
       {
@@ -14866,11 +15449,11 @@
     "rating": 0.704,
     "similar": [
       "pocketbook-inkpad-color-2",
+      "pocketbook-verta-color",
       "pocketbook-inkpad-color",
-      "pocketbook-era-color",
       "pocketbook-verse-pro",
-      "vivlio-inkpad-color-3",
-      "pocketbook-verse-pro-color"
+      "pocketbook-verse-pro-color",
+      "vivlio-inkpad-color-3"
     ],
     "pros": [
       {
@@ -19542,9 +20125,9 @@
     "similar": [
       "pocketbook-era-lite",
       "pocketbook-inkpad-4",
-      "pocketbook-era-color",
-      "pocketbook-verse-pro",
+      "pocketbook-verta",
       "pocketbook-verse-pro-color",
+      "pocketbook-verse-pro",
       "vivlio-inkpad-4"
     ],
     "pros": [
@@ -21757,8 +22340,8 @@
       "pocketbook-basic-lux-4",
       "pocketbook-basic-lux-3",
       "pocketbook-verse-pro-color",
-      "vivlio-light",
-      "pocketbook-verse-pro"
+      "pocketbook-verse-pro",
+      "vivlio-light"
     ],
     "pros": [
       {
@@ -21856,8 +22439,8 @@
       "pocketbook-inkpad-color-3",
       "pocketbook-era-color",
       "pocketbook-verse-pro",
-      "vivlio-inkpad-color-3",
-      "pocketbook-verse-pro-color"
+      "pocketbook-verse-pro-color",
+      "vivlio-inkpad-color-3"
     ],
     "pros": [
       {
