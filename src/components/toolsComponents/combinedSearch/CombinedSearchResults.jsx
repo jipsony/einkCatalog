@@ -233,8 +233,8 @@ export default function CombinedSearchResults(props) {
   const renderSubText = (row) => {
     if (row.s)
       return (
-        <Box fontSize={"10px"} color="var(--appColorDarkGrey)" mr=".5rem">
-          {`( ${row.s} )`}
+        <Box fontSize={"10px"} color="var(--appColorDarkGrey)" mr=".5rem" ml=".5rem" >
+          {`  ${row.s}`}
         </Box>
       );
   };
