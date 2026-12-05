@@ -11,6 +11,11 @@
       "s": "2026"
     },
     {
+      "id": "xteink-x4-classic",
+      "fullName": "Xteink X4 Classic",
+      "s": "2026"
+    },
+    {
       "id": "metalio-e-ink-4-plus",
       "fullName": "Metalio E Ink 4 Plus",
       "s": "2026"
@@ -48,22 +53,22 @@
     {
       "id": "kindle-colorsoft-2-signature-edition",
       "fullName": "Kindle Colorsoft 2 Signature Edition",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-colorsoft-2",
       "fullName": "Kindle Colorsoft 2",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-paperwhite-7-signature-edition",
       "fullName": "Kindle Paperwhite 7 Signature Edition",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-paperwhite-7",
       "fullName": "Kindle Paperwhite 7",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-aluminum-2026",
@@ -93,7 +98,7 @@
     {
       "id": "boox-picco",
       "fullName": "Boox Picco",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "xteink-x4-pro",
@@ -103,7 +108,7 @@
     {
       "id": "kindle-scribe-3-without-front-light",
       "fullName": "Kindle Scribe 3 without Front Light",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "boox-go-103-gen-ii-lumi",
@@ -433,7 +438,7 @@
     {
       "id": "m5stack-papers3",
       "fullName": "M5Stack PaperS3",
-      "s": "2024"
+      "s": "2025"
     },
     {
       "id": "remarkable-paper-pro",
@@ -1424,6 +1429,14 @@
       "icon": "fa-building"
     },
     {
+      "id": "Xteink",
+      "fullName": "Xteink",
+      "specialType": "link",
+      "link": "/e-readers/brands/Xteink",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "Metalio",
       "fullName": "Metalio",
       "specialType": "link",
@@ -1460,14 +1473,6 @@
       "fullName": "Boox",
       "specialType": "link",
       "link": "/e-readers/brands/Boox",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Xteink",
-      "fullName": "Xteink",
-      "specialType": "link",
-      "link": "/e-readers/brands/Xteink",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -2179,7 +2184,7 @@
     {
       "id": "boox-picco",
       "fullName": "Boox Picco",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "boox-poke-4-lite",
@@ -2574,12 +2579,12 @@
     {
       "id": "kindle-colorsoft-2",
       "fullName": "Kindle Colorsoft 2",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-colorsoft-2-signature-edition",
       "fullName": "Kindle Colorsoft 2 Signature Edition",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-colorsoft-signature-edition",
@@ -2654,12 +2659,12 @@
     {
       "id": "kindle-paperwhite-7",
       "fullName": "Kindle Paperwhite 7",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-paperwhite-7-signature-edition",
       "fullName": "Kindle Paperwhite 7 Signature Edition",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-scribe",
@@ -2679,7 +2684,7 @@
     {
       "id": "kindle-scribe-3-without-front-light",
       "fullName": "Kindle Scribe 3 without Front Light",
-      "s": "Upcoming"
+      "s": "2026"
     },
     {
       "id": "kindle-scribe-colorsoft",
@@ -2853,7 +2858,7 @@
     {
       "id": "m5stack-papers3",
       "fullName": "M5Stack PaperS3",
-      "s": "2024"
+      "s": "2025"
     },
     {
       "id": "Meebook",
@@ -3530,6 +3535,11 @@
       "id": "xteink-x4",
       "fullName": "Xteink X4",
       "s": "2025"
+    },
+    {
+      "id": "xteink-x4-classic",
+      "fullName": "Xteink X4 Classic",
+      "s": "2026"
     },
     {
       "id": "xteink-x4-pro",

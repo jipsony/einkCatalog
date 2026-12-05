@@ -193,6 +193,107 @@
     ]
   },
   {
+    "id": "xteink-x4-classic",
+    "brand": "Xteink",
+    "name": "Xteink X4 Classic",
+    "fullName": "Xteink X4 Classic",
+    "releaseDate": "2026 / 09",
+    "price": 89,
+    "screenSize": 4.3,
+    "resolution": "480 x 800",
+    "screenType": "E Ink",
+    "operatingSystem": "Custom",
+    "androidVersion": null,
+    "dimensions": "69 x 114 x 4.9",
+    "weight": 68,
+    "cpu": "0.24 GHz | 2 cores",
+    "storage": "16 GB",
+    "ram": "8.512 MB",
+    "battery": "920 mAh",
+    "aspectRatio": "3:5",
+    "screenLight": false,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": false,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": false,
+    "browser": false,
+    "textToSpeech": false,
+    "waterproof": false,
+    "touchscreen": false,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": false,
+    "email": false,
+    "availability": "Available",
+    "bookStore": false,
+    "libby": false,
+    "dimensionsH": 114,
+    "dimensionsL": 69,
+    "dimensionsW": 4.9,
+    "pixelDensity": 217,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Budget",
+    "sizeCategory": "Compact",
+    "categories": [
+      "Budget",
+      "Compact",
+      "For Reading"
+    ],
+    "rating": 0.426,
+    "similar": [
+      "xteink-x4-pro",
+      "xteink-x3",
+      "xteink-x4",
+      "boox-picco",
+      "famue-bf01",
+      "kindle-2024"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Small form factor makes it very portable"
+      },
+      {
+        "text": "Slim design at only 4.9mm thick"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No front light, requires external lighting to read in the dark"
+      },
+      {
+        "text": "No touchscreen, navigation relies entirely on physical buttons"
+      },
+      {
+        "text": "4.3\" screen may be too small for some"
+      },
+      {
+        "text": "Small 920 mAh battery, may require more frequent charging than other e-readers"
+      }
+    ]
+  },
+  {
     "id": "metalio-e-ink-4-plus",
     "brand": "Metalio",
     "name": "Metalio E Ink 4 Plus",
@@ -256,8 +357,8 @@
       "m5stack-papers3",
       "famue-bf07",
       "obook-5",
-      "durobo-krono",
-      "boox-palma-2"
+      "boox-palma-2",
+      "xteink-x4"
     ],
     "pros": [
       {
@@ -918,7 +1019,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Upcoming",
+    "availability": "Available",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 174.7,
@@ -1010,7 +1111,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Upcoming",
+    "availability": "Available",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 174.7,
@@ -1102,7 +1203,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Upcoming",
+    "availability": "Available",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 174.7,
@@ -1191,7 +1292,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Upcoming",
+    "availability": "Available",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 174.7,
@@ -1766,7 +1867,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Upcoming",
+    "availability": "Available",
     "bookStore": false,
     "libby": false,
     "dimensionsH": 105.5,
@@ -1784,10 +1885,10 @@
     ],
     "rating": 0.516,
     "similar": [
+      "xteink-x4-classic",
       "xteink-x4-pro",
       "xteink-x3",
       "eegoread-a4",
-      "eegoread-a4-lite",
       "kindle-2024",
       "xteink-x4"
     ],
@@ -1882,11 +1983,11 @@
     ],
     "rating": 0.48,
     "similar": [
+      "xteink-x4-classic",
       "xteink-x3",
       "xteink-x4",
       "boox-picco",
       "eegoread-a4",
-      "eegoread-a4-lite",
       "kindle-2024"
     ],
     "pros": [
@@ -1959,7 +2060,7 @@
     "wirelessCharging": false,
     "cloudStorage": true,
     "email": false,
-    "availability": "Upcoming",
+    "availability": "Available",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 245,
@@ -3374,10 +3475,10 @@
     "rating": 0.39,
     "similar": [
       "xteink-x4-pro",
+      "xteink-x4-classic",
       "famue-bf01",
       "boox-picco",
       "xteink-x4",
-      "eegoread-a4",
       "kindle-2024"
     ],
     "pros": [
@@ -4475,8 +4576,8 @@
       "boox-tab-x",
       "boox-max-lumi-2",
       "boox-tab-x-c",
+      "dasung-not-ereader-133",
       "boox-note-air-4-c",
-      "geniatech-kloudnote",
       "ratta-supernote-a5-x2-manta"
     ],
     "pros": [
@@ -6504,8 +6605,8 @@
     "similar": [
       "penstar-enote",
       "mobiscribe-the-origin",
+      "kindle-scribe",
       "lenovo-smart-paper",
-      "meebook-m103",
       "remarkable-2",
       "boox-go-103"
     ],
@@ -7457,7 +7558,7 @@
     "brand": "Xteink",
     "name": "Xteink X4",
     "fullName": "Xteink X4",
-    "releaseDate": "2025 / 08",
+    "releaseDate": "2025",
     "price": 69,
     "screenSize": 4.3,
     "resolution": "480 x 800",
@@ -7493,7 +7594,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Available",
+    "availability": "Discontinued",
     "bookStore": false,
     "libby": false,
     "dimensionsH": 114,
@@ -7514,10 +7615,10 @@
     "rating": 0.468,
     "similar": [
       "xteink-x4-pro",
+      "xteink-x4-classic",
       "xteink-x3",
       "boox-picco",
-      "famue-bf01",
-      "ratta-supernote-a5-x2-manta",
+      "kindle-paperwhite-6",
       "kindle-2024"
     ],
     "pros": [
@@ -7817,9 +7918,9 @@
     "similar": [
       "metalio-e-ink-4-plus",
       "xteink-x4-pro",
+      "xteink-x4-classic",
       "boox-picco",
       "xteink-x4",
-      "famue-bf01",
       "kindle-2024"
     ],
     "pros": [
@@ -8436,7 +8537,7 @@
     "brand": "M5Stack",
     "name": "M5Stack PaperS3",
     "fullName": "M5Stack PaperS3",
-    "releaseDate": "2024 / 01",
+    "releaseDate": "2025",
     "price": 59,
     "screenSize": 4.7,
     "resolution": "540 x 960",
@@ -8472,7 +8573,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Available",
+    "availability": "Discontinued",
     "bookStore": false,
     "libby": false,
     "dimensionsH": 121.5,
@@ -8493,10 +8594,10 @@
     "similar": [
       "famue-bf07",
       "metalio-e-ink-4",
-      "xteink-x3",
-      "famue-bf01",
-      "boox-palma",
-      "xteink-x4"
+      "xteink-x4-pro",
+      "xteink-x4",
+      "xteink-x4-classic",
+      "boox-palma"
     ],
     "pros": [
       {
@@ -8898,8 +8999,8 @@
       "kindle-paperwhite-6",
       "kindle-2024",
       "kindle-oasis-2",
-      "kindle-11",
       "kindle-paperwhite-7",
+      "kindle-paperwhite-7-signature-edition",
       "kobo-libra-2"
     ],
     "pros": [
@@ -8992,8 +9093,8 @@
       "kindle-paperwhite-6-signature-edition",
       "kindle-2024",
       "kindle-oasis-2",
-      "kindle-11",
       "kindle-paperwhite-7",
+      "kindle-paperwhite-7-signature-edition",
       "kobo-libra-2"
     ],
     "pros": [
@@ -9087,7 +9188,7 @@
       "kindle-paperwhite-6-signature-edition",
       "kindle-2026",
       "kindle-aluminum-2026",
-      "kindle-11",
+      "kindle-paperwhite-7",
       "kobo-clara-bw"
     ],
     "pros": [
@@ -9277,8 +9378,8 @@
     "similar": [
       "vivlio-light-hd-color",
       "meebook-m6c",
-      "tolino-shine-color",
       "kobo-clara-2e",
+      "tolino-shine-color",
       "kobo-clara-bw",
       "kobo-libra-colour"
     ],
@@ -17173,7 +17274,7 @@
     "brand": "Dasung",
     "name": "Dasung Not-eReader 133",
     "fullName": "Dasung Not-eReader 133",
-    "releaseDate": "2023 / 08",
+    "releaseDate": "2023",
     "price": 899,
     "screenSize": 13.3,
     "resolution": "1650 x 2200",
@@ -17209,7 +17310,7 @@
     "wirelessCharging": false,
     "cloudStorage": true,
     "email": true,
-    "availability": "Available",
+    "availability": "Discontinued",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 316,
@@ -17231,7 +17332,7 @@
       "boox-tab-x",
       "boox-note-max",
       "dasung-not-ereader-103",
-      "boox-tab-x-c",
+      "boox-max-lumi-2",
       "boox-tab-ultra-c-pro",
       "ratta-supernote-a5-x2-manta"
     ],
@@ -18678,7 +18779,7 @@
       "spc-dickens-light-2",
       "woxter-scriba-195-paperlight-tp",
       "bemi-cognita-tab-5",
-      "kindle-paperwhite-6",
+      "xteink-x4",
       "kindle-2024"
     ],
     "pros": [
@@ -18903,7 +19004,7 @@
     "brand": "Kindle",
     "name": "Kindle Scribe",
     "fullName": "Kindle Scribe",
-    "releaseDate": "2022 / 11",
+    "releaseDate": "2022",
     "price": 339.99,
     "screenSize": 10.2,
     "resolution": "1860 x 2480",
@@ -18939,7 +19040,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Available",
+    "availability": "Discontinued",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 230,
@@ -19008,7 +19109,7 @@
     "brand": "Kindle",
     "name": "Kindle 11",
     "fullName": "Kindle 11",
-    "releaseDate": "2022 / 10",
+    "releaseDate": "2022",
     "price": 119.99,
     "screenSize": 6,
     "resolution": "1072 x 1448",
@@ -19044,7 +19145,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Available",
+    "availability": "Discontinued",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 157.8,
@@ -19062,9 +19163,9 @@
     ],
     "rating": 0.505,
     "similar": [
+      "kindle-paperwhite-2",
+      "kindle-oasis",
       "kindle-voyage",
-      "kindle-2026",
-      "kindle-aluminum-2026",
       "kindle-paperwhite-6",
       "kindle-2024",
       "kobo-nia"
@@ -19097,7 +19198,7 @@
     "brand": "Kobo",
     "name": "Kobo Clara 2E",
     "fullName": "Kobo Clara 2E",
-    "releaseDate": "2022 / 09",
+    "releaseDate": "2022",
     "price": 129.99,
     "screenSize": 6,
     "resolution": "1072 x 1448",
@@ -19133,7 +19234,7 @@
     "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
-    "availability": "Available",
+    "availability": "Discontinued",
     "bookStore": true,
     "libby": true,
     "dimensionsH": 159,
@@ -19152,12 +19253,12 @@
     ],
     "rating": 0.574,
     "similar": [
-      "kobo-clara-bw",
       "kobo-libra-2",
+      "kobo-clara-bw",
       "kobo-clara-colour",
       "kobo-sage",
       "kobo-nia",
-      "boox-poke-4-lite"
+      "tolino-shine-5"
     ],
     "pros": [
       {
@@ -21246,8 +21347,8 @@
     ],
     "rating": 0.705,
     "similar": [
-      "kobo-libra-2",
       "kobo-clara-2e",
+      "kobo-libra-2",
       "tolino-epos-3",
       "meebook-m103",
       "ratta-supernote-a6-x",
@@ -23478,9 +23579,9 @@
     "similar": [
       "remarkable-paper-pure",
       "remarkable-1",
+      "kindle-scribe",
       "penstar-enote",
       "boox-go-103",
-      "penstar-enote-2",
       "kindle-paperwhite-6"
     ],
     "pros": [
@@ -23582,7 +23683,7 @@
       "kobo-aura-edition-2",
       "kobo-libra-2",
       "kobo-clara-bw",
-      "vivlio-light"
+      "kindle-11"
     ],
     "pros": [
       {
@@ -24028,7 +24129,7 @@
     "similar": [
       "kindle-voyage",
       "kindle-paperwhite-3",
-      "kindle-paperwhite-2",
+      "kindle-11",
       "kindle-paperwhite-6",
       "kindle-2024",
       "kobo-clara-hd"
@@ -24403,7 +24504,7 @@
     "similar": [
       "kindle-voyage",
       "kindle-oasis-3",
-      "kindle-11",
+      "kindle-paperwhite-7",
       "kindle-paperwhite-6-signature-edition",
       "kindle-paperwhite-6",
       "kobo-libra-h2o"
@@ -24765,7 +24866,7 @@
     "similar": [
       "kindle-10",
       "kindle-paperwhite-2",
-      "kindle-paperwhite-3",
+      "kindle-11",
       "kindle-paperwhite-6",
       "kindle-2024",
       "kobo-aura-edition-2"
@@ -25408,8 +25509,8 @@
     "rating": 0.491,
     "similar": [
       "kindle-paperwhite-4",
-      "kindle-11",
       "kindle-paperwhite-3",
+      "kindle-oasis-2",
       "kindle-paperwhite-6",
       "kindle-2024",
       "kobo-aura-h2o"
@@ -25681,8 +25782,8 @@
     "rating": 0.435,
     "similar": [
       "kindle-oasis",
+      "kindle-11",
       "kindle-paperwhite-3",
-      "kindle-10",
       "kindle-paperwhite-6",
       "kindle-2024",
       "kobo-aura-edition-2"
