@@ -14,7 +14,7 @@ export default function ItemImageCard(props) {
       justifyContent="center"
       paddedBackground
     >
-      <Stack w={"100%"}>
+      <Stack w={"100%"} >
         <Image
           maxH={"15rem"}
           src={buildFrontImageUrl(props.itemInfo?.id)}
@@ -23,26 +23,25 @@ export default function ItemImageCard(props) {
           fontSize="11px"
           color={"var(--appColorAccent)"}
           opacity={0.7}
-          _dark={{opacity: 1}}
-              w={"100%"}
-
+          _dark={{ opacity: 1 }}
+          w={"100%"}
         >
-            <Flex
-              w={"100%"}
-              justifyContent={"space-between"}
-              px=".5rem"
-              pb="4px"
-              overflow="hidden"
-              whiteSpace="nowrap"
-              flexWrap="nowrap"
-            >
-              <Box overflow="hidden" flexShrink={1} minW={0}>
-                <ItemAttributeIcons itemInfo={props.itemInfo} />
-              </Box>
-              <ItemScreenSpecsPreview
-                itemInfo={props?.itemInfo}
-              ></ItemScreenSpecsPreview>
-            </Flex>
+          <Flex
+            w={"100%"}
+            justifyContent={"space-between"}
+            px=".5rem"
+            pb="4px"
+            overflow="hidden"
+            whiteSpace="nowrap"
+            flexWrap="nowrap"
+          >
+            <Box overflow="hidden" flexShrink={1} minW={0}>
+              <ItemAttributeIcons itemInfo={props.itemInfo} />
+            </Box>
+            <ItemScreenSpecsPreview
+              itemInfo={props?.itemInfo}
+            ></ItemScreenSpecsPreview>
+          </Flex>
         </Box>
       </Stack>
     </ItemCard>

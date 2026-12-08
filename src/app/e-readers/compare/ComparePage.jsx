@@ -36,6 +36,7 @@ import CombinedSearchModal from "@/components/toolsComponents/combinedSearch/Com
 import CompareKeyValueIcon from "./CompareKeyValueIcon";
 import { itemsSearchList } from "@/lib/item/itemSearchList";
 import AppBreadcrumbs from "@/components/toolsComponents/AppBreadcrumbs";
+import CompareRecap from "./CompareRecap";
 
 export default function ComparePage(props) {
   const parentPagePath = `${itemMainRoute}/compare`;
@@ -481,6 +482,17 @@ export default function ComparePage(props) {
                     ></CompareRecap>
                   </GridItem>
                 )} */}
+
+                  {compareInfo &&
+                    compareWithInfo &&
+                    compareInfo?.id !== compareWithInfo?.id && (
+                      <GridItem gridColumn={{ lg: "span 2" }}>
+                        <CompareRecap
+                          compareInfo={compareInfo}
+                          compareWithInfo={compareWithInfo}
+                        ></CompareRecap>
+                      </GridItem>
+                    )}
                   {compareInfo && (
                     <GridItem
                       height={{ base: "auto", lg: "100%" }}
