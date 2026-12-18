@@ -821,7 +821,7 @@
     "wirelessCharging": false,
     "cloudStorage": true,
     "email": false,
-    "availability": "Upcoming",
+    "availability": "Available",
     "bookStore": true,
     "libby": false,
     "dimensionsH": 154,
