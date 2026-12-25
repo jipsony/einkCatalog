@@ -1,31 +1,6 @@
 {
   "unsorted": [
     {
-      "id": "eegoread-a4-lite",
-      "fullName": "Eegoread A4 Lite",
-      "s": "2026"
-    },
-    {
-      "id": "eegoread-a4",
-      "fullName": "Eegoread A4",
-      "s": "2026"
-    },
-    {
-      "id": "xteink-x4-classic",
-      "fullName": "Xteink X4 Classic",
-      "s": "2026"
-    },
-    {
-      "id": "metalio-e-ink-4-plus",
-      "fullName": "Metalio E Ink 4 Plus",
-      "s": "2026"
-    },
-    {
-      "id": "metalio-e-ink-4",
-      "fullName": "Metalio E-Ink 4",
-      "s": "2026"
-    },
-    {
       "id": "pocketbook-verta-color",
       "fullName": "PocketBook Verta Color",
       "s": "Upcoming"
@@ -36,18 +11,8 @@
       "s": "Upcoming"
     },
     {
-      "id": "pocketbook-inkpad-eo-2",
-      "fullName": "PocketBook InkPad Eo 2",
-      "s": "2026"
-    },
-    {
       "id": "pocketbook-q",
       "fullName": "PocketBook Q",
-      "s": "2026"
-    },
-    {
-      "id": "remarkable-paper-pure",
-      "fullName": "reMarkable Paper Pure",
       "s": "2026"
     },
     {
@@ -81,6 +46,21 @@
       "s": "2026"
     },
     {
+      "id": "pocketbook-inkpad-eo-2",
+      "fullName": "PocketBook InkPad Eo 2",
+      "s": "2026"
+    },
+    {
+      "id": "metalio-e-ink-4-plus",
+      "fullName": "Metalio E Ink 4 Plus",
+      "s": "2026"
+    },
+    {
+      "id": "metalio-e-ink-4",
+      "fullName": "Metalio E-Ink 4",
+      "s": "2026"
+    },
+    {
       "id": "boox-note-air-6-c",
       "fullName": "Boox Note Air 6 C",
       "s": "2026"
@@ -101,8 +81,23 @@
       "s": "2026"
     },
     {
+      "id": "xteink-x4-classic",
+      "fullName": "Xteink X4 Classic",
+      "s": "2026"
+    },
+    {
       "id": "xteink-x4-pro",
       "fullName": "Xteink X4 Pro",
+      "s": "2026"
+    },
+    {
+      "id": "eegoread-a4-lite",
+      "fullName": "Eegoread A4 Lite",
+      "s": "2026"
+    },
+    {
+      "id": "eegoread-a4",
+      "fullName": "Eegoread A4",
       "s": "2026"
     },
     {
@@ -111,28 +106,8 @@
       "s": "2026"
     },
     {
-      "id": "boox-go-103-gen-ii-lumi",
-      "fullName": "Boox Go 10.3 (Gen II) Lumi",
-      "s": "2026"
-    },
-    {
-      "id": "boox-go-103-gen-ii",
-      "fullName": "Boox Go 10.3 (Gen II)",
-      "s": "2026"
-    },
-    {
       "id": "boox-go-6-gen-ii",
       "fullName": "Boox Go 6 (Gen II)",
-      "s": "2026"
-    },
-    {
-      "id": "pocketbook-era-lite",
-      "fullName": "PocketBook Era Lite",
-      "s": "2026"
-    },
-    {
-      "id": "pocketbook-inkpad-one",
-      "fullName": "PocketBook Inkpad One",
       "s": "2026"
     },
     {
@@ -141,8 +116,28 @@
       "s": "2026"
     },
     {
+      "id": "bemi-cognita-tab-7-pro",
+      "fullName": "Bemi Cognita Tab 7 Pro",
+      "s": "2026"
+    },
+    {
+      "id": "remarkable-paper-pure",
+      "fullName": "reMarkable Paper Pure",
+      "s": "2026"
+    },
+    {
+      "id": "pocketbook-era-lite",
+      "fullName": "PocketBook Era Lite",
+      "s": "2026"
+    },
+    {
       "id": "bigme-b7-pro-bw",
       "fullName": "Bigme B7 Pro BW",
+      "s": "2026"
+    },
+    {
+      "id": "durobo-krono",
+      "fullName": "DuRoBo Krono",
       "s": "2026"
     },
     {
@@ -161,8 +156,13 @@
       "s": "2026"
     },
     {
-      "id": "bigme-hibreak-plus",
-      "fullName": "Bigme Hibreak Plus",
+      "id": "boox-go-103-gen-ii-lumi",
+      "fullName": "Boox Go 10.3 (Gen II) Lumi",
+      "s": "2026"
+    },
+    {
+      "id": "boox-go-103-gen-ii",
+      "fullName": "Boox Go 10.3 (Gen II)",
       "s": "2026"
     },
     {
@@ -176,18 +176,13 @@
       "s": "2026"
     },
     {
-      "id": "xteink-x3",
-      "fullName": "Xteink X3",
+      "id": "pocketbook-inkpad-one",
+      "fullName": "PocketBook Inkpad One",
       "s": "2026"
     },
     {
-      "id": "durobo-krono",
-      "fullName": "DuRoBo Krono",
-      "s": "2026"
-    },
-    {
-      "id": "bemi-cognita-tab-7-pro",
-      "fullName": "Bemi Cognita Tab 7 Pro",
+      "id": "bigme-hibreak-plus",
+      "fullName": "Bigme Hibreak Plus",
       "s": "2026"
     },
     {
@@ -196,9 +191,9 @@
       "s": "2026"
     },
     {
-      "id": "remarkable-paper-pro-move",
-      "fullName": "reMarkable Paper Pro Move",
-      "s": "2025"
+      "id": "xteink-x3",
+      "fullName": "Xteink X3",
+      "s": "2026"
     },
     {
       "id": "kindle-scribe-colorsoft",
@@ -211,29 +206,19 @@
       "s": "2025"
     },
     {
-      "id": "kindle-colorsoft",
-      "fullName": "Kindle Colorsoft",
+      "id": "harborinno-paper-7",
+      "fullName": "Harborinno Paper 7",
       "s": "2025"
     },
     {
-      "id": "boox-go-color-7-gen-ii",
-      "fullName": "Boox Go Color 7 Gen II",
+      "id": "harborinno-paper-7-lite",
+      "fullName": "Harborinno Paper 7 Lite",
       "s": "2025"
     },
     {
-      "id": "boox-go-7",
-      "fullName": "Boox Go 7",
+      "id": "montblanc-digital-paper",
+      "fullName": "Montblanc Digital Paper",
       "s": "2025"
-    },
-    {
-      "id": "boox-tab-x-c",
-      "fullName": "Boox Tab X C",
-      "s": "2025"
-    },
-    {
-      "id": "boox-note-max",
-      "fullName": "Boox Note Max",
-      "s": "2024"
     },
     {
       "id": "boox-palma-2-pro",
@@ -246,8 +231,43 @@
       "s": "2025"
     },
     {
-      "id": "pocketbook-verse-lite",
-      "fullName": "PocketBook Verse Lite",
+      "id": "bigme-hibreak-s-color",
+      "fullName": "Bigme Hibreak S Color",
+      "s": "2025"
+    },
+    {
+      "id": "bigme-hibreak-s-bw",
+      "fullName": "Bigme Hibreak S BW",
+      "s": "2025"
+    },
+    {
+      "id": "bemi-cognita-tab-6-proc",
+      "fullName": "Bemi Cognita Tab 6 ProC",
+      "s": "2025"
+    },
+    {
+      "id": "bemi-cognita-tab-6-plus",
+      "fullName": "Bemi Cognita Tab 6 Plus",
+      "s": "2025"
+    },
+    {
+      "id": "remarkable-paper-pro-move",
+      "fullName": "reMarkable Paper Pro Move",
+      "s": "2025"
+    },
+    {
+      "id": "bigme-hibreak-pro-color",
+      "fullName": "Bigme Hibreak Pro Color",
+      "s": "2025"
+    },
+    {
+      "id": "musnap-x",
+      "fullName": "Musnap X",
+      "s": "2025"
+    },
+    {
+      "id": "huion-ink-eb1011",
+      "fullName": "Huion Ink EB1011",
       "s": "2025"
     },
     {
@@ -266,73 +286,13 @@
       "s": "2025"
     },
     {
-      "id": "bigme-hibreak-pro-color",
-      "fullName": "Bigme Hibreak Pro Color",
+      "id": "bemi-cognita-tab-6",
+      "fullName": "Bemi Cognita Tab 6",
       "s": "2025"
     },
     {
-      "id": "bigme-hibreak-pro",
-      "fullName": "Bigme Hibreak Pro",
-      "s": "2025"
-    },
-    {
-      "id": "bigme-hibreak-s-color",
-      "fullName": "Bigme Hibreak S Color",
-      "s": "2025"
-    },
-    {
-      "id": "bigme-hibreak-s-bw",
-      "fullName": "Bigme Hibreak S BW",
-      "s": "2025"
-    },
-    {
-      "id": "bigme-b751c-s",
-      "fullName": "Bigme B751C S",
-      "s": "2025"
-    },
-    {
-      "id": "harborinno-paper-7",
-      "fullName": "Harborinno Paper 7",
-      "s": "2025"
-    },
-    {
-      "id": "harborinno-paper-7-lite",
-      "fullName": "Harborinno Paper 7 Lite",
-      "s": "2025"
-    },
-    {
-      "id": "viwoods-aipaper-reader",
-      "fullName": "Viwoods AiPaper Reader",
-      "s": "2024"
-    },
-    {
-      "id": "viwoods-aipaper-reader-c",
-      "fullName": "Viwoods AiPaper Reader C",
-      "s": "2025"
-    },
-    {
-      "id": "inkbook-focus-color",
-      "fullName": "InkBOOK Focus Color",
-      "s": "2025"
-    },
-    {
-      "id": "inkbook-focus-plus",
-      "fullName": "InkBOOK Focus Plus",
-      "s": "2021"
-    },
-    {
-      "id": "inkbook-solaris-color",
-      "fullName": "InkBOOK Solaris Color",
-      "s": "2025"
-    },
-    {
-      "id": "inkbook-solaris",
-      "fullName": "InkBOOK Solaris",
-      "s": "2020"
-    },
-    {
-      "id": "vivlio-light-zen",
-      "fullName": "Vivlio Light Zen",
+      "id": "kindle-colorsoft",
+      "fullName": "Kindle Colorsoft",
       "s": "2025"
     },
     {
@@ -346,18 +306,13 @@
       "s": "2025"
     },
     {
-      "id": "iflytek-ainote-2",
-      "fullName": "iFlytek AINOTE 2",
-      "s": "2024"
-    },
-    {
-      "id": "spc-dickens-light-2-pro",
-      "fullName": "SPC Dickens Light 2 Pro",
+      "id": "famue-bf07",
+      "fullName": "Famue BF07",
       "s": "2025"
     },
     {
-      "id": "musnap-x",
-      "fullName": "Musnap X",
+      "id": "bigme-b751c-s",
+      "fullName": "Bigme B751C S",
       "s": "2025"
     },
     {
@@ -376,6 +331,11 @@
       "s": "2025"
     },
     {
+      "id": "inkbook-focus-color",
+      "fullName": "InkBOOK Focus Color",
+      "s": "2025"
+    },
+    {
       "id": "musnap-neo-c",
       "fullName": "Musnap Neo C",
       "s": "2025"
@@ -386,13 +346,43 @@
       "s": "2025"
     },
     {
-      "id": "xteink-x4",
-      "fullName": "Xteink X4",
+      "id": "boox-go-color-7-gen-ii",
+      "fullName": "Boox Go Color 7 Gen II",
       "s": "2025"
     },
     {
-      "id": "montblanc-digital-paper",
-      "fullName": "Montblanc Digital Paper",
+      "id": "boox-go-7",
+      "fullName": "Boox Go 7",
+      "s": "2025"
+    },
+    {
+      "id": "boox-tab-x-c",
+      "fullName": "Boox Tab X C",
+      "s": "2025"
+    },
+    {
+      "id": "viwoods-aipaper-reader-c",
+      "fullName": "Viwoods AiPaper Reader C",
+      "s": "2025"
+    },
+    {
+      "id": "veidoo-e8",
+      "fullName": "Veidoo E8",
+      "s": "2025"
+    },
+    {
+      "id": "pocketbook-verse-lite",
+      "fullName": "PocketBook Verse Lite",
+      "s": "2025"
+    },
+    {
+      "id": "inkbook-solaris-color",
+      "fullName": "InkBOOK Solaris Color",
+      "s": "2025"
+    },
+    {
+      "id": "vivlio-light-zen",
+      "fullName": "Vivlio Light Zen",
       "s": "2025"
     },
     {
@@ -406,33 +396,18 @@
       "s": "2025"
     },
     {
-      "id": "bemi-cognita-tab-6-proc",
-      "fullName": "Bemi Cognita Tab 6 ProC",
+      "id": "bigme-hibreak-pro",
+      "fullName": "Bigme Hibreak Pro",
       "s": "2025"
     },
     {
-      "id": "bemi-cognita-tab-6-plus",
-      "fullName": "Bemi Cognita Tab 6 Plus",
+      "id": "spc-dickens-light-2-pro",
+      "fullName": "SPC Dickens Light 2 Pro",
       "s": "2025"
     },
     {
-      "id": "bemi-cognita-tab-6",
-      "fullName": "Bemi Cognita Tab 6",
-      "s": "2025"
-    },
-    {
-      "id": "veidoo-e8",
-      "fullName": "Veidoo E8",
-      "s": "2025"
-    },
-    {
-      "id": "famue-bf07",
-      "fullName": "Famue BF07",
-      "s": "2025"
-    },
-    {
-      "id": "huion-ink-eb1011",
-      "fullName": "Huion Ink EB1011",
+      "id": "xteink-x4",
+      "fullName": "Xteink X4",
       "s": "2025"
     },
     {
@@ -441,8 +416,23 @@
       "s": "2025"
     },
     {
-      "id": "remarkable-paper-pro",
-      "fullName": "reMarkable Paper Pro",
+      "id": "boox-note-max",
+      "fullName": "Boox Note Max",
+      "s": "2024"
+    },
+    {
+      "id": "paperslate-pro",
+      "fullName": "Paperslate Pro",
+      "s": "2024"
+    },
+    {
+      "id": "paperslate",
+      "fullName": "Paperslate",
+      "s": "2024"
+    },
+    {
+      "id": "bemi-cognita-tab-8-pro",
+      "fullName": "Bemi Cognita Tab 8 Pro",
       "s": "2024"
     },
     {
@@ -471,18 +461,73 @@
       "s": "2024"
     },
     {
-      "id": "kobo-libra-colour",
-      "fullName": "Kobo Libra Colour",
+      "id": "boox-palma-2",
+      "fullName": "Boox Palma 2",
       "s": "2024"
     },
     {
-      "id": "kobo-clara-colour",
-      "fullName": "Kobo Clara Colour",
+      "id": "boox-note-air-4-c",
+      "fullName": "Boox Note Air 4 C",
       "s": "2024"
     },
     {
-      "id": "kobo-clara-bw",
-      "fullName": "Kobo Clara BW",
+      "id": "bemi-cognita-tab-8",
+      "fullName": "Bemi Cognita Tab 8",
+      "s": "2024"
+    },
+    {
+      "id": "viwoods-aipaper-reader",
+      "fullName": "Viwoods AiPaper Reader",
+      "s": "2024"
+    },
+    {
+      "id": "remarkable-paper-pro",
+      "fullName": "reMarkable Paper Pro",
+      "s": "2024"
+    },
+    {
+      "id": "pocketbook-color-note",
+      "fullName": "PocketBook Color Note",
+      "s": "2024"
+    },
+    {
+      "id": "mobiscribe-wave-color-3",
+      "fullName": "MobiScribe Wave Color 3",
+      "s": "2024"
+    },
+    {
+      "id": "meebook-m103",
+      "fullName": "Meebook M103",
+      "s": "2024"
+    },
+    {
+      "id": "boox-go-6",
+      "fullName": "Boox Go 6",
+      "s": "2024"
+    },
+    {
+      "id": "ratta-supernote-a5-x2-manta",
+      "fullName": "Ratta Supernote A5 X2 Manta",
+      "s": "2024"
+    },
+    {
+      "id": "bemi-cognita-tab-5",
+      "fullName": "Bemi Cognita Tab 5",
+      "s": "2024"
+    },
+    {
+      "id": "bigme-inknote-x",
+      "fullName": "Bigme InkNote X",
+      "s": "2024"
+    },
+    {
+      "id": "viwoods-aipaper",
+      "fullName": "Viwoods AiPaper",
+      "s": "2024"
+    },
+    {
+      "id": "viwoods-aipaper-mini",
+      "fullName": "Viwoods AiPaper Mini",
       "s": "2024"
     },
     {
@@ -496,31 +541,6 @@
       "s": "2024"
     },
     {
-      "id": "meebook-m6c",
-      "fullName": "Meebook M6C",
-      "s": "2024"
-    },
-    {
-      "id": "meebook-m103",
-      "fullName": "Meebook M103",
-      "s": "2024"
-    },
-    {
-      "id": "boox-palma-2",
-      "fullName": "Boox Palma 2",
-      "s": "2024"
-    },
-    {
-      "id": "boox-note-air-4-c",
-      "fullName": "Boox Note Air 4 C",
-      "s": "2024"
-    },
-    {
-      "id": "boox-go-6",
-      "fullName": "Boox Go 6",
-      "s": "2024"
-    },
-    {
       "id": "boox-go-color-7",
       "fullName": "Boox Go Color 7",
       "s": "2024"
@@ -528,46 +548,6 @@
     {
       "id": "boox-go-103",
       "fullName": "Boox Go 10.3",
-      "s": "2024"
-    },
-    {
-      "id": "ratta-supernote-a5-x2-manta",
-      "fullName": "Ratta Supernote A5 X2 Manta",
-      "s": "2024"
-    },
-    {
-      "id": "pocketbook-color-note",
-      "fullName": "PocketBook Color Note",
-      "s": "2024"
-    },
-    {
-      "id": "pocketbook-inkpad-eo",
-      "fullName": "PocketBook InkPad Eo",
-      "s": "2024"
-    },
-    {
-      "id": "pocketbook-era-color",
-      "fullName": "PocketBook Era Color",
-      "s": "2024"
-    },
-    {
-      "id": "pocketbook-verse-pro-color",
-      "fullName": "PocketBook Verse Pro Color",
-      "s": "2024"
-    },
-    {
-      "id": "bigme-hibreak-color",
-      "fullName": "Bigme Hibreak Color",
-      "s": "2024"
-    },
-    {
-      "id": "bigme-hibreak-bw",
-      "fullName": "Bigme Hibreak B&W",
-      "s": "2024"
-    },
-    {
-      "id": "bigme-inknote-x",
-      "fullName": "Bigme InkNote X",
       "s": "2024"
     },
     {
@@ -596,28 +576,28 @@
       "s": "2024"
     },
     {
-      "id": "bigme-b751c",
-      "fullName": "Bigme B751C",
+      "id": "penstar-enote",
+      "fullName": "Penstar eNote",
       "s": "2024"
     },
     {
-      "id": "bigme-b751",
-      "fullName": "Bigme B751",
+      "id": "famue-bf01",
+      "fullName": "Famue BF01",
       "s": "2024"
     },
     {
-      "id": "mobiscribe-wave-color-3",
-      "fullName": "MobiScribe Wave Color 3",
+      "id": "bigme-hibreak-color",
+      "fullName": "Bigme Hibreak Color",
+      "s": "2024"
+    },
+    {
+      "id": "bigme-hibreak-bw",
+      "fullName": "Bigme Hibreak B&W",
       "s": "2024"
     },
     {
       "id": "daylight-computer-dc-1",
       "fullName": "Daylight Computer DC-1",
-      "s": "2024"
-    },
-    {
-      "id": "hannspree-hannsnote2",
-      "fullName": "Hannspree HannsNote2",
       "s": "2024"
     },
     {
@@ -636,13 +616,53 @@
       "s": "2024"
     },
     {
-      "id": "viwoods-aipaper",
-      "fullName": "Viwoods AiPaper",
+      "id": "silvergear-e-reader",
+      "fullName": "Silvergear e-reader",
       "s": "2024"
     },
     {
-      "id": "viwoods-aipaper-mini",
-      "fullName": "Viwoods AiPaper Mini",
+      "id": "huion-ink-eb1010",
+      "fullName": "Huion Ink EB1010",
+      "s": "2024"
+    },
+    {
+      "id": "iflytek-ainote-2",
+      "fullName": "iFlytek AINOTE 2",
+      "s": "2024"
+    },
+    {
+      "id": "kobo-libra-colour",
+      "fullName": "Kobo Libra Colour",
+      "s": "2024"
+    },
+    {
+      "id": "kobo-clara-colour",
+      "fullName": "Kobo Clara Colour",
+      "s": "2024"
+    },
+    {
+      "id": "kobo-clara-bw",
+      "fullName": "Kobo Clara BW",
+      "s": "2024"
+    },
+    {
+      "id": "meebook-m6c",
+      "fullName": "Meebook M6C",
+      "s": "2024"
+    },
+    {
+      "id": "pocketbook-inkpad-eo",
+      "fullName": "PocketBook InkPad Eo",
+      "s": "2024"
+    },
+    {
+      "id": "pocketbook-era-color",
+      "fullName": "PocketBook Era Color",
+      "s": "2024"
+    },
+    {
+      "id": "pocketbook-verse-pro-color",
+      "fullName": "PocketBook Verse Pro Color",
       "s": "2024"
     },
     {
@@ -656,73 +676,43 @@
       "s": "2024"
     },
     {
-      "id": "penstar-enote",
-      "fullName": "Penstar eNote",
-      "s": "2024"
-    },
-    {
       "id": "iflytek-ainote-air-2",
       "fullName": "iFlytek AINOTE Air 2",
       "s": "2024"
     },
     {
-      "id": "paperslate-pro",
-      "fullName": "Paperslate Pro",
+      "id": "hannspree-hannsnote2",
+      "fullName": "Hannspree HannsNote2",
       "s": "2024"
     },
     {
-      "id": "paperslate",
-      "fullName": "Paperslate",
+      "id": "bigme-b751c",
+      "fullName": "Bigme B751C",
       "s": "2024"
     },
     {
-      "id": "silvergear-e-reader",
-      "fullName": "Silvergear e-reader",
+      "id": "bigme-b751",
+      "fullName": "Bigme B751",
       "s": "2024"
     },
     {
-      "id": "bemi-cognita-tab-8-pro",
-      "fullName": "Bemi Cognita Tab 8 Pro",
-      "s": "2024"
-    },
-    {
-      "id": "bemi-cognita-tab-8",
-      "fullName": "Bemi Cognita Tab 8",
-      "s": "2024"
-    },
-    {
-      "id": "bemi-cognita-tab-5",
-      "fullName": "Bemi Cognita Tab 5",
-      "s": "2024"
-    },
-    {
-      "id": "famue-bf01",
-      "fullName": "Famue BF01",
-      "s": "2024"
-    },
-    {
-      "id": "huion-ink-eb1010",
-      "fullName": "Huion Ink EB1010",
-      "s": "2024"
-    },
-    {
-      "id": "kobo-elipsa-2e",
-      "fullName": "Kobo Elipsa 2E",
+      "id": "boox-note-air-3",
+      "fullName": "Boox Note Air 3",
       "s": "2023"
     },
     {
-      "id": "lenovo-smart-paper",
-      "fullName": "Lenovo Smart Paper",
+      "id": "ratta-supernote-a6-x2-nomad",
+      "fullName": "Ratta Supernote A6 X2 Nomad",
       "s": "2023"
     },
     {
-      "id": "meebook-m6",
-      "fullName": "Meebook M6",
+      "id": "pocketbook-inkpad-color-3",
+      "fullName": "PocketBook InkPad Color 3",
       "s": "2023"
     },
     {
-      "id": "meebook-m7",
-      "fullName": "Meebook M7",
+      "id": "woxter-scriba-195-s",
+      "fullName": "Woxter Scriba 195 S",
       "s": "2023"
     },
     {
@@ -736,53 +726,13 @@
       "s": "2023"
     },
     {
-      "id": "boox-note-air-3",
-      "fullName": "Boox Note Air 3",
-      "s": "2023"
-    },
-    {
-      "id": "boox-page",
-      "fullName": "Boox Page",
-      "s": "2023"
-    },
-    {
-      "id": "boox-palma",
-      "fullName": "Boox Palma",
-      "s": "2023"
-    },
-    {
-      "id": "boox-tab-mini-c",
-      "fullName": "Boox Tab Mini C",
-      "s": "2023"
-    },
-    {
-      "id": "boox-poke-5",
-      "fullName": "Boox Poke 5",
-      "s": "2023"
-    },
-    {
-      "id": "boox-tab-ultra-c",
-      "fullName": "Boox Tab Ultra C",
-      "s": "2023"
-    },
-    {
-      "id": "boox-tab-x",
-      "fullName": "Boox Tab X",
-      "s": "2023"
-    },
-    {
-      "id": "ratta-supernote-a6-x2-nomad",
-      "fullName": "Ratta Supernote A6 X2 Nomad",
+      "id": "bemi-cognita-x",
+      "fullName": "Bemi Cognita X",
       "s": "2023"
     },
     {
       "id": "nook-glowlight-4-plus",
       "fullName": "Nook GlowLight 4 Plus",
-      "s": "2023"
-    },
-    {
-      "id": "pocketbook-basic-lux-4",
-      "fullName": "PocketBook Basic Lux 4",
       "s": "2023"
     },
     {
@@ -796,8 +746,83 @@
       "s": "2023"
     },
     {
-      "id": "pocketbook-inkpad-color-3",
-      "fullName": "PocketBook InkPad Color 3",
+      "id": "pocketbook-inkpad-x-pro",
+      "fullName": "PocketBook InkPad X Pro",
+      "s": "2023"
+    },
+    {
+      "id": "geniatech-kloudnote-slim",
+      "fullName": "Geniatech KloudNote Slim",
+      "s": "2023"
+    },
+    {
+      "id": "geniatech-kloudnote-s",
+      "fullName": "Geniatech KloudNote S",
+      "s": "2023"
+    },
+    {
+      "id": "geniatech-kloudnote-mini",
+      "fullName": "Geniatech KloudNote Mini",
+      "s": "2023"
+    },
+    {
+      "id": "bemi-cognita-light-2",
+      "fullName": "Bemi Cognita Light 2",
+      "s": "2023"
+    },
+    {
+      "id": "boox-palma",
+      "fullName": "Boox Palma",
+      "s": "2023"
+    },
+    {
+      "id": "pocketbook-basic-lux-4",
+      "fullName": "PocketBook Basic Lux 4",
+      "s": "2023"
+    },
+    {
+      "id": "meebook-m7",
+      "fullName": "Meebook M7",
+      "s": "2023"
+    },
+    {
+      "id": "boox-page",
+      "fullName": "Boox Page",
+      "s": "2023"
+    },
+    {
+      "id": "boox-tab-mini-c",
+      "fullName": "Boox Tab Mini C",
+      "s": "2023"
+    },
+    {
+      "id": "bigme-read",
+      "fullName": "Bigme Read",
+      "s": "2023"
+    },
+    {
+      "id": "vivlio-inkpad-4",
+      "fullName": "Vivlio InkPad 4",
+      "s": "2023"
+    },
+    {
+      "id": "vivlio-light-hd",
+      "fullName": "Vivlio Light HD",
+      "s": "2023"
+    },
+    {
+      "id": "vivlio-light",
+      "fullName": "Vivlio Light",
+      "s": "2023"
+    },
+    {
+      "id": "lenovo-smart-paper",
+      "fullName": "Lenovo Smart Paper",
+      "s": "2023"
+    },
+    {
+      "id": "boox-poke-5",
+      "fullName": "Boox Poke 5",
       "s": "2023"
     },
     {
@@ -806,8 +831,38 @@
       "s": "2023"
     },
     {
-      "id": "pocketbook-inkpad-x-pro",
-      "fullName": "PocketBook InkPad X Pro",
+      "id": "bigme-s6-color-lite",
+      "fullName": "Bigme S6 Color+ Lite",
+      "s": "2023"
+    },
+    {
+      "id": "bigme-inknote-color-lite",
+      "fullName": "Bigme InkNote Color+ Lite",
+      "s": "2023"
+    },
+    {
+      "id": "hisense-hi-reader-pro",
+      "fullName": "Hisense Hi Reader Pro",
+      "s": "2023"
+    },
+    {
+      "id": "eyemoo-epaper-s1",
+      "fullName": "Eyemoo Epaper S1",
+      "s": "2023"
+    },
+    {
+      "id": "veidoo-e5",
+      "fullName": "Veidoo E5",
+      "s": "2023"
+    },
+    {
+      "id": "kobo-elipsa-2e",
+      "fullName": "Kobo Elipsa 2E",
+      "s": "2023"
+    },
+    {
+      "id": "boox-tab-ultra-c",
+      "fullName": "Boox Tab Ultra C",
       "s": "2023"
     },
     {
@@ -816,8 +871,13 @@
       "s": "2023"
     },
     {
-      "id": "bigme-s6-color-lite",
-      "fullName": "Bigme S6 Color+ Lite",
+      "id": "bigme-inknote-s",
+      "fullName": "Bigme InkNote S",
+      "s": "2023"
+    },
+    {
+      "id": "moaan-inkpalm-5-mini-pro",
+      "fullName": "Moaan InkPalm 5 Mini Pro",
       "s": "2023"
     },
     {
@@ -831,8 +891,13 @@
       "s": "2023"
     },
     {
-      "id": "bigme-inknote-color-lite",
-      "fullName": "Bigme InkNote Color+ Lite",
+      "id": "hisense-hi-reader",
+      "fullName": "Hisense Hi Reader",
+      "s": "2023"
+    },
+    {
+      "id": "meebook-m6",
+      "fullName": "Meebook M6",
       "s": "2023"
     },
     {
@@ -846,13 +911,18 @@
       "s": "2023"
     },
     {
-      "id": "bigme-inknote-s",
-      "fullName": "Bigme InkNote S",
+      "id": "hisense-a7-cc",
+      "fullName": "Hisense A7 CC",
       "s": "2023"
     },
     {
-      "id": "bigme-read",
-      "fullName": "Bigme Read",
+      "id": "hisense-a7",
+      "fullName": "Hisense A7",
+      "s": "2023"
+    },
+    {
+      "id": "boox-tab-x",
+      "fullName": "Boox Tab X",
       "s": "2023"
     },
     {
@@ -876,94 +946,109 @@
       "s": "2023"
     },
     {
-      "id": "dasung-not-ereader-133",
-      "fullName": "Dasung Not-eReader 133",
-      "s": "2023"
-    },
-    {
-      "id": "hisense-hi-reader",
-      "fullName": "Hisense Hi Reader",
-      "s": "2023"
-    },
-    {
-      "id": "hisense-hi-reader-pro",
-      "fullName": "Hisense Hi Reader Pro",
-      "s": "2023"
-    },
-    {
-      "id": "hisense-a7-cc",
-      "fullName": "Hisense A7 CC",
-      "s": "2023"
-    },
-    {
-      "id": "hisense-a7",
-      "fullName": "Hisense A7",
-      "s": "2023"
-    },
-    {
-      "id": "moaan-inkpalm-5-mini-pro",
-      "fullName": "Moaan InkPalm 5 Mini Pro",
-      "s": "2023"
-    },
-    {
-      "id": "eyemoo-epaper-s1",
-      "fullName": "Eyemoo Epaper S1",
-      "s": "2023"
-    },
-    {
       "id": "bookeen-nota",
       "fullName": "Bookeen Notéa",
       "s": "2023"
     },
     {
-      "id": "vivlio-inkpad-4",
-      "fullName": "Vivlio InkPad 4",
+      "id": "dasung-not-ereader-133",
+      "fullName": "Dasung Not-eReader 133",
       "s": "2023"
     },
     {
-      "id": "vivlio-light-hd",
-      "fullName": "Vivlio Light HD",
-      "s": "2023"
+      "id": "woxter-scriba-195-paperlight-tp",
+      "fullName": "Woxter Scriba 195 Paperlight TP",
+      "s": "2022"
     },
     {
-      "id": "vivlio-light",
-      "fullName": "Vivlio Light",
-      "s": "2023"
+      "id": "boox-tab-ultra",
+      "fullName": "Boox Tab Ultra",
+      "s": "2022"
     },
     {
-      "id": "geniatech-kloudnote-slim",
-      "fullName": "Geniatech KloudNote Slim",
-      "s": "2023"
+      "id": "boox-nova-air-2",
+      "fullName": "Boox Nova Air 2",
+      "s": "2022"
     },
     {
-      "id": "geniatech-kloudnote-s",
-      "fullName": "Geniatech KloudNote S",
-      "s": "2023"
+      "id": "boox-leaf-2",
+      "fullName": "Boox Leaf 2",
+      "s": "2022"
     },
     {
-      "id": "geniatech-kloudnote-mini",
-      "fullName": "Geniatech KloudNote Mini",
-      "s": "2023"
+      "id": "tolino-epos-3",
+      "fullName": "Tolino Epos 3",
+      "s": "2022"
     },
     {
-      "id": "woxter-scriba-195-s",
-      "fullName": "Woxter Scriba 195 S",
-      "s": "2023"
+      "id": "pocketbook-era",
+      "fullName": "PocketBook Era",
+      "s": "2022"
     },
     {
-      "id": "bemi-cognita-x",
-      "fullName": "Bemi Cognita X",
-      "s": "2023"
+      "id": "nook-glowlight-4e",
+      "fullName": "Nook GlowLight 4e",
+      "s": "2022"
     },
     {
-      "id": "bemi-cognita-light-2",
-      "fullName": "Bemi Cognita Light 2",
-      "s": "2023"
+      "id": "meebook-p6",
+      "fullName": "Meebook P6",
+      "s": "2022"
     },
     {
-      "id": "veidoo-e5",
-      "fullName": "Veidoo E5",
-      "s": "2023"
+      "id": "boox-note-air-2-plus",
+      "fullName": "Boox Note Air 2 Plus",
+      "s": "2022"
+    },
+    {
+      "id": "boox-poke-4-lite",
+      "fullName": "Boox Poke 4 Lite",
+      "s": "2022"
+    },
+    {
+      "id": "hisense-a9",
+      "fullName": "Hisense A9",
+      "s": "2022"
+    },
+    {
+      "id": "moaan-inkpalm-plus",
+      "fullName": "Moaan InkPalm Plus",
+      "s": "2022"
+    },
+    {
+      "id": "meebook-p78-pro",
+      "fullName": "Meebook P78 Pro",
+      "s": "2022"
+    },
+    {
+      "id": "meebook-p10-pro",
+      "fullName": "Meebook P10 Pro",
+      "s": "2022"
+    },
+    {
+      "id": "boox-nova-air-c",
+      "fullName": "Boox Nova Air C",
+      "s": "2022"
+    },
+    {
+      "id": "pocketbook-basic-lux-3",
+      "fullName": "PocketBook Basic Lux 3",
+      "s": "2022"
+    },
+    {
+      "id": "moaan-inkpalm-5-mini-gen-2",
+      "fullName": "Moaan InkPalm 5 Mini gen 2",
+      "s": "2022"
+    },
+    {
+      "id": "huawei-matepad-paper",
+      "fullName": "Huawei MatePad Paper",
+      "s": "2022"
+    },
+    {
+      "id": "inkbook-focus",
+      "fullName": "InkBOOK Focus",
+      "s": "2022"
     },
     {
       "id": "kindle-scribe",
@@ -981,99 +1066,19 @@
       "s": "2022"
     },
     {
-      "id": "meebook-p6",
-      "fullName": "Meebook P6",
-      "s": "2022"
+      "id": "nook-glowlight-4",
+      "fullName": "Nook GlowLight 4",
+      "s": "2021"
     },
     {
-      "id": "meebook-p78-pro",
-      "fullName": "Meebook P78 Pro",
-      "s": "2022"
+      "id": "boox-leaf",
+      "fullName": "Boox Leaf",
+      "s": "2021"
     },
     {
-      "id": "meebook-p10-pro",
-      "fullName": "Meebook P10 Pro",
-      "s": "2022"
-    },
-    {
-      "id": "boox-tab-ultra",
-      "fullName": "Boox Tab Ultra",
-      "s": "2022"
-    },
-    {
-      "id": "boox-note-air-2-plus",
-      "fullName": "Boox Note Air 2 Plus",
-      "s": "2022"
-    },
-    {
-      "id": "boox-nova-air-2",
-      "fullName": "Boox Nova Air 2",
-      "s": "2022"
-    },
-    {
-      "id": "boox-leaf-2",
-      "fullName": "Boox Leaf 2",
-      "s": "2022"
-    },
-    {
-      "id": "boox-poke-4-lite",
-      "fullName": "Boox Poke 4 Lite",
-      "s": "2022"
-    },
-    {
-      "id": "boox-nova-air-c",
-      "fullName": "Boox Nova Air C",
-      "s": "2022"
-    },
-    {
-      "id": "nook-glowlight-4e",
-      "fullName": "Nook GlowLight 4e",
-      "s": "2022"
-    },
-    {
-      "id": "pocketbook-basic-lux-3",
-      "fullName": "PocketBook Basic Lux 3",
-      "s": "2022"
-    },
-    {
-      "id": "pocketbook-era",
-      "fullName": "PocketBook Era",
-      "s": "2022"
-    },
-    {
-      "id": "hisense-a9",
-      "fullName": "Hisense A9",
-      "s": "2022"
-    },
-    {
-      "id": "moaan-inkpalm-5-mini-gen-2",
-      "fullName": "Moaan InkPalm 5 Mini gen 2",
-      "s": "2022"
-    },
-    {
-      "id": "moaan-inkpalm-plus",
-      "fullName": "Moaan InkPalm Plus",
-      "s": "2022"
-    },
-    {
-      "id": "tolino-epos-3",
-      "fullName": "Tolino Epos 3",
-      "s": "2022"
-    },
-    {
-      "id": "huawei-matepad-paper",
-      "fullName": "Huawei MatePad Paper",
-      "s": "2022"
-    },
-    {
-      "id": "inkbook-focus",
-      "fullName": "InkBOOK Focus",
-      "s": "2022"
-    },
-    {
-      "id": "woxter-scriba-195-paperlight-tp",
-      "fullName": "Woxter Scriba 195 Paperlight TP",
-      "s": "2022"
+      "id": "inkbook-focus-plus",
+      "fullName": "InkBOOK Focus Plus",
+      "s": "2021"
     },
     {
       "id": "kindle-paperwhite-5-signature-edition",
@@ -1096,18 +1101,8 @@
       "s": "2021"
     },
     {
-      "id": "kobo-elipsa",
-      "fullName": "Kobo Elipsa",
-      "s": "2021"
-    },
-    {
       "id": "boox-max-lumi-2",
       "fullName": "Boox Max Lumi 2",
-      "s": "2021"
-    },
-    {
-      "id": "boox-leaf",
-      "fullName": "Boox Leaf",
       "s": "2021"
     },
     {
@@ -1121,33 +1116,8 @@
       "s": "2021"
     },
     {
-      "id": "boox-nova-air",
-      "fullName": "Boox Nova Air",
-      "s": "2021"
-    },
-    {
-      "id": "boox-nova-3-color",
-      "fullName": "Boox Nova 3 Color",
-      "s": "2021"
-    },
-    {
-      "id": "ratta-supernote-a6-x",
-      "fullName": "Ratta Supernote A6 X",
-      "s": "2021"
-    },
-    {
-      "id": "nook-glowlight-4",
-      "fullName": "Nook GlowLight 4",
-      "s": "2021"
-    },
-    {
-      "id": "reinkstone-r1",
-      "fullName": "Reinkstone R1",
-      "s": "2021"
-    },
-    {
-      "id": "reinkstone-r1-reader",
-      "fullName": "Reinkstone R1 Reader",
+      "id": "spc-dickens-light-pro",
+      "fullName": "SPC Dickens Light Pro",
       "s": "2021"
     },
     {
@@ -1156,13 +1126,8 @@
       "s": "2021"
     },
     {
-      "id": "pocketbook-inkpad-color",
-      "fullName": "PocketBook InkPad Color",
-      "s": "2021"
-    },
-    {
-      "id": "mobiscribe-the-origin",
-      "fullName": "MobiScribe The Origin",
+      "id": "boox-nova-air",
+      "fullName": "Boox Nova Air",
       "s": "2021"
     },
     {
@@ -1171,18 +1136,8 @@
       "s": "2021"
     },
     {
-      "id": "dasung-not-ereader-103",
-      "fullName": "Dasung Not-eReader 103",
-      "s": "2021"
-    },
-    {
-      "id": "hisense-touch",
-      "fullName": "Hisense Touch",
-      "s": "2021"
-    },
-    {
-      "id": "inkbook-calypso-plus",
-      "fullName": "InkBOOK Calypso Plus",
+      "id": "ratta-supernote-a6-x",
+      "fullName": "Ratta Supernote A6 X",
       "s": "2021"
     },
     {
@@ -1196,9 +1151,54 @@
       "s": "2021"
     },
     {
-      "id": "spc-dickens-light-pro",
-      "fullName": "SPC Dickens Light Pro",
+      "id": "kobo-elipsa",
+      "fullName": "Kobo Elipsa",
       "s": "2021"
+    },
+    {
+      "id": "reinkstone-r1",
+      "fullName": "Reinkstone R1",
+      "s": "2021"
+    },
+    {
+      "id": "reinkstone-r1-reader",
+      "fullName": "Reinkstone R1 Reader",
+      "s": "2021"
+    },
+    {
+      "id": "boox-nova-3-color",
+      "fullName": "Boox Nova 3 Color",
+      "s": "2021"
+    },
+    {
+      "id": "pocketbook-inkpad-color",
+      "fullName": "PocketBook InkPad Color",
+      "s": "2021"
+    },
+    {
+      "id": "inkbook-calypso-plus",
+      "fullName": "InkBOOK Calypso Plus",
+      "s": "2021"
+    },
+    {
+      "id": "mobiscribe-the-origin",
+      "fullName": "MobiScribe The Origin",
+      "s": "2021"
+    },
+    {
+      "id": "dasung-not-ereader-103",
+      "fullName": "Dasung Not-eReader 103",
+      "s": "2021"
+    },
+    {
+      "id": "hisense-touch",
+      "fullName": "Hisense Touch",
+      "s": "2021"
+    },
+    {
+      "id": "inkbook-solaris",
+      "fullName": "InkBOOK Solaris",
+      "s": "2020"
     },
     {
       "id": "remarkable-2",
@@ -1211,23 +1211,23 @@
       "s": "2020"
     },
     {
-      "id": "kindle-oasis-3",
-      "fullName": "Kindle Oasis 3",
-      "s": "2019"
-    },
-    {
-      "id": "kindle-10",
-      "fullName": "Kindle 10",
-      "s": "2019"
-    },
-    {
       "id": "kobo-libra-h2o",
       "fullName": "Kobo Libra H2O",
       "s": "2019"
     },
     {
+      "id": "kindle-oasis-3",
+      "fullName": "Kindle Oasis 3",
+      "s": "2019"
+    },
+    {
       "id": "nook-glowlight-plus-78",
       "fullName": "Nook GlowLight Plus 7.8",
+      "s": "2019"
+    },
+    {
+      "id": "kindle-10",
+      "fullName": "Kindle 10",
       "s": "2019"
     },
     {
@@ -1246,8 +1246,8 @@
       "s": "2018"
     },
     {
-      "id": "remarkable-1",
-      "fullName": "reMarkable 1",
+      "id": "nook-glowlight-3",
+      "fullName": "Nook GlowLight 3",
       "s": "2017"
     },
     {
@@ -1256,24 +1256,14 @@
       "s": "2017"
     },
     {
+      "id": "remarkable-1",
+      "fullName": "reMarkable 1",
+      "s": "2017"
+    },
+    {
       "id": "kobo-aura-h2o-edition-2",
       "fullName": "Kobo Aura H2O Edition 2",
       "s": "2017"
-    },
-    {
-      "id": "nook-glowlight-3",
-      "fullName": "Nook GlowLight 3",
-      "s": "2017"
-    },
-    {
-      "id": "kindle-8",
-      "fullName": "Kindle 8",
-      "s": "2016"
-    },
-    {
-      "id": "kindle-oasis",
-      "fullName": "Kindle Oasis",
-      "s": "2016"
     },
     {
       "id": "kobo-aura-one",
@@ -1286,8 +1276,18 @@
       "s": "2016"
     },
     {
-      "id": "kindle-paperwhite-3",
-      "fullName": "Kindle Paperwhite 3",
+      "id": "kindle-8",
+      "fullName": "Kindle 8",
+      "s": "2016"
+    },
+    {
+      "id": "kindle-oasis",
+      "fullName": "Kindle Oasis",
+      "s": "2016"
+    },
+    {
+      "id": "nook-glowlight-plus",
+      "fullName": "Nook GlowLight Plus",
       "s": "2015"
     },
     {
@@ -1296,13 +1296,13 @@
       "s": "2015"
     },
     {
-      "id": "kobo-glo-hd",
-      "fullName": "Kobo Glo HD",
+      "id": "kindle-paperwhite-3",
+      "fullName": "Kindle Paperwhite 3",
       "s": "2015"
     },
     {
-      "id": "nook-glowlight-plus",
-      "fullName": "Nook GlowLight Plus",
+      "id": "kobo-glo-hd",
+      "fullName": "Kobo Glo HD",
       "s": "2015"
     },
     {
@@ -1321,6 +1321,11 @@
       "s": "2014"
     },
     {
+      "id": "nook-glowlight",
+      "fullName": "Nook GlowLight",
+      "s": "2013"
+    },
+    {
       "id": "kindle-paperwhite-2",
       "fullName": "Kindle Paperwhite 2",
       "s": "2013"
@@ -1333,11 +1338,6 @@
     {
       "id": "kobo-aura-hd",
       "fullName": "Kobo Aura HD",
-      "s": "2013"
-    },
-    {
-      "id": "nook-glowlight",
-      "fullName": "Nook GlowLight",
       "s": "2013"
     },
     {
@@ -1386,19 +1386,24 @@
       "s": "2011"
     },
     {
-      "id": "kindle-keyboard",
-      "fullName": "Kindle Keyboard",
+      "id": "kobo-wifi",
+      "fullName": "Kobo WiFi",
       "s": "2010"
     },
     {
-      "id": "kobo-wifi",
-      "fullName": "Kobo WiFi",
+      "id": "kindle-keyboard",
+      "fullName": "Kindle Keyboard",
       "s": "2010"
     },
     {
       "id": "kobo-original",
       "fullName": "Kobo Original",
       "s": "2010"
+    },
+    {
+      "id": "nook-1st-edition",
+      "fullName": "Nook 1st Edition",
+      "s": "2009"
     },
     {
       "id": "kindle-dx",
@@ -1411,52 +1416,15 @@
       "s": "2009"
     },
     {
-      "id": "nook-1st-edition",
-      "fullName": "Nook 1st Edition",
-      "s": "2009"
-    },
-    {
       "id": "kindle-1",
       "fullName": "Kindle 1",
       "s": "2007"
-    },
-    {
-      "id": "Eegoread",
-      "fullName": "Eegoread",
-      "specialType": "link",
-      "link": "/e-readers/brands/Eegoread",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Xteink",
-      "fullName": "Xteink",
-      "specialType": "link",
-      "link": "/e-readers/brands/Xteink",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Metalio",
-      "fullName": "Metalio",
-      "specialType": "link",
-      "link": "/e-readers/brands/Metalio",
-      "prefix": "Brand",
-      "icon": "fa-building"
     },
     {
       "id": "PocketBook",
       "fullName": "PocketBook",
       "specialType": "link",
       "link": "/e-readers/brands/PocketBook",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "reMarkable",
-      "fullName": "reMarkable",
-      "specialType": "link",
-      "link": "/e-readers/brands/reMarkable",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1469,10 +1437,34 @@
       "icon": "fa-building"
     },
     {
+      "id": "Metalio",
+      "fullName": "Metalio",
+      "specialType": "link",
+      "link": "/e-readers/brands/Metalio",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "Boox",
       "fullName": "Boox",
       "specialType": "link",
       "link": "/e-readers/brands/Boox",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Xteink",
+      "fullName": "Xteink",
+      "specialType": "link",
+      "link": "/e-readers/brands/Xteink",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Eegoread",
+      "fullName": "Eegoread",
+      "specialType": "link",
+      "link": "/e-readers/brands/Eegoread",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1485,10 +1477,18 @@
       "icon": "fa-building"
     },
     {
-      "id": "Musnap",
-      "fullName": "Musnap",
+      "id": "Bemi",
+      "fullName": "Bemi",
       "specialType": "link",
-      "link": "/e-readers/brands/Musnap",
+      "link": "/e-readers/brands/Bemi",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "reMarkable",
+      "fullName": "reMarkable",
+      "specialType": "link",
+      "link": "/e-readers/brands/reMarkable",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1501,10 +1501,10 @@
       "icon": "fa-building"
     },
     {
-      "id": "Bemi",
-      "fullName": "Bemi",
+      "id": "Musnap",
+      "fullName": "Musnap",
       "specialType": "link",
-      "link": "/e-readers/brands/Bemi",
+      "link": "/e-readers/brands/Musnap",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1517,82 +1517,10 @@
       "icon": "fa-building"
     },
     {
-      "id": "Viwoods",
-      "fullName": "Viwoods",
-      "specialType": "link",
-      "link": "/e-readers/brands/Viwoods",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "InkBOOK",
-      "fullName": "InkBOOK",
-      "specialType": "link",
-      "link": "/e-readers/brands/InkBOOK",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Vivlio",
-      "fullName": "Vivlio",
-      "specialType": "link",
-      "link": "/e-readers/brands/Vivlio",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Penstar",
-      "fullName": "Penstar",
-      "specialType": "link",
-      "link": "/e-readers/brands/Penstar",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "iFlytek",
-      "fullName": "iFlytek",
-      "specialType": "link",
-      "link": "/e-readers/brands/iFlytek",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "SPC",
-      "fullName": "SPC",
-      "specialType": "link",
-      "link": "/e-readers/brands/SPC",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
       "id": "Montblanc",
       "fullName": "Montblanc",
       "specialType": "link",
       "link": "/e-readers/brands/Montblanc",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Obook",
-      "fullName": "Obook",
-      "specialType": "link",
-      "link": "/e-readers/brands/Obook",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Veidoo",
-      "fullName": "Veidoo",
-      "specialType": "link",
-      "link": "/e-readers/brands/Veidoo",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Famue",
-      "fullName": "Famue",
-      "specialType": "link",
-      "link": "/e-readers/brands/Famue",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1605,6 +1533,70 @@
       "icon": "fa-building"
     },
     {
+      "id": "Penstar",
+      "fullName": "Penstar",
+      "specialType": "link",
+      "link": "/e-readers/brands/Penstar",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Famue",
+      "fullName": "Famue",
+      "specialType": "link",
+      "link": "/e-readers/brands/Famue",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "InkBOOK",
+      "fullName": "InkBOOK",
+      "specialType": "link",
+      "link": "/e-readers/brands/InkBOOK",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Viwoods",
+      "fullName": "Viwoods",
+      "specialType": "link",
+      "link": "/e-readers/brands/Viwoods",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Veidoo",
+      "fullName": "Veidoo",
+      "specialType": "link",
+      "link": "/e-readers/brands/Veidoo",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Vivlio",
+      "fullName": "Vivlio",
+      "specialType": "link",
+      "link": "/e-readers/brands/Vivlio",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Obook",
+      "fullName": "Obook",
+      "specialType": "link",
+      "link": "/e-readers/brands/Obook",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "SPC",
+      "fullName": "SPC",
+      "specialType": "link",
+      "link": "/e-readers/brands/SPC",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "M5Stack",
       "fullName": "M5Stack",
       "specialType": "link",
@@ -1613,10 +1605,18 @@
       "icon": "fa-building"
     },
     {
-      "id": "Kobo",
-      "fullName": "Kobo",
+      "id": "Paperslate",
+      "fullName": "Paperslate",
       "specialType": "link",
-      "link": "/e-readers/brands/Kobo",
+      "link": "/e-readers/brands/Paperslate",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "MobiScribe",
+      "fullName": "MobiScribe",
+      "specialType": "link",
+      "link": "/e-readers/brands/MobiScribe",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1637,26 +1637,10 @@
       "icon": "fa-building"
     },
     {
-      "id": "MobiScribe",
-      "fullName": "MobiScribe",
-      "specialType": "link",
-      "link": "/e-readers/brands/MobiScribe",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
       "id": "Daylight",
       "fullName": "Daylight",
       "specialType": "link",
       "link": "/e-readers/brands/Daylight",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Hannspree",
-      "fullName": "Hannspree",
-      "specialType": "link",
-      "link": "/e-readers/brands/Hannspree",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1669,14 +1653,6 @@
       "icon": "fa-building"
     },
     {
-      "id": "Paperslate",
-      "fullName": "Paperslate",
-      "specialType": "link",
-      "link": "/e-readers/brands/Paperslate",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
       "id": "Silvergear",
       "fullName": "Silvergear",
       "specialType": "link",
@@ -1685,10 +1661,34 @@
       "icon": "fa-building"
     },
     {
-      "id": "Lenovo",
-      "fullName": "Lenovo",
+      "id": "iFlytek",
+      "fullName": "iFlytek",
       "specialType": "link",
-      "link": "/e-readers/brands/Lenovo",
+      "link": "/e-readers/brands/iFlytek",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Kobo",
+      "fullName": "Kobo",
+      "specialType": "link",
+      "link": "/e-readers/brands/Kobo",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Hannspree",
+      "fullName": "Hannspree",
+      "specialType": "link",
+      "link": "/e-readers/brands/Hannspree",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Woxter",
+      "fullName": "Woxter",
+      "specialType": "link",
+      "link": "/e-readers/brands/Woxter",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1701,10 +1701,18 @@
       "icon": "fa-building"
     },
     {
-      "id": "Dasung",
-      "fullName": "Dasung",
+      "id": "Geniatech",
+      "fullName": "Geniatech",
       "specialType": "link",
-      "link": "/e-readers/brands/Dasung",
+      "link": "/e-readers/brands/Geniatech",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Lenovo",
+      "fullName": "Lenovo",
+      "specialType": "link",
+      "link": "/e-readers/brands/Lenovo",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1717,18 +1725,18 @@
       "icon": "fa-building"
     },
     {
-      "id": "Moaan",
-      "fullName": "Moaan",
-      "specialType": "link",
-      "link": "/e-readers/brands/Moaan",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
       "id": "Eyemoo",
       "fullName": "Eyemoo",
       "specialType": "link",
       "link": "/e-readers/brands/Eyemoo",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Moaan",
+      "fullName": "Moaan",
+      "specialType": "link",
+      "link": "/e-readers/brands/Moaan",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1741,18 +1749,10 @@
       "icon": "fa-building"
     },
     {
-      "id": "Geniatech",
-      "fullName": "Geniatech",
+      "id": "Dasung",
+      "fullName": "Dasung",
       "specialType": "link",
-      "link": "/e-readers/brands/Geniatech",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Woxter",
-      "fullName": "Woxter",
-      "specialType": "link",
-      "link": "/e-readers/brands/Woxter",
+      "link": "/e-readers/brands/Dasung",
       "prefix": "Brand",
       "icon": "fa-building"
     },
