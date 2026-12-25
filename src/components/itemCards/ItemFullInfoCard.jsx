@@ -160,7 +160,7 @@ export default function ItemFullInfoCard(props) {
             <Box
               fontWeight={"bold"}
               as={props.isFullPage ? "h2" : "h3"}
-              fontFamily={"var(--font-roboto-mono), Arial, sans-serif"}
+              fontFamily={"var(--font-primary), Arial, sans-serif"}
               // fontFamily={"Newsreader Variable, Georgia, serif"}
             >
               {section.label}

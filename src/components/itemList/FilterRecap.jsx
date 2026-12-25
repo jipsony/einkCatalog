@@ -39,7 +39,6 @@ export default function FilterRecap(props) {
             userSelect={"none"}
             opacity={isPendingPlus ? 0.3 : 1}
             as="a"
-            fontFamily="var(--font-roboto-mono)"
             fontWeight={"bold"}
             letterSpacing="0.04em"
             borderRadius="20px"

@@ -76,6 +76,7 @@ function FrontPageFunctionalityCard(props) {
         h="100%"
         borderRadius={"18px"}
         overflow="hidden"
+        
       >
         <Box as={props?. href ? "a" : "div"} height="100%" href={props?.href ?? undefined}>
           <SimpleGrid templateColumns={"1fr 1fr"} height="100%">
@@ -112,7 +113,6 @@ function FrontPageFunctionalityCard(props) {
                   gap="0.25rem"
                   mt="1rem"
                   fontSize="0.75rem"
-                  fontFamily="var(--font-roboto-mono)"
                   letterSpacing="0.06em"
                   color="var(--appColorAccent)"
                   textDecor={"underline"}
@@ -148,7 +148,7 @@ function GenericFrontPageTitle(props) {
       className="appTextFont"
       // textDecor={"underline"}
       textUnderlineOffset={".7rem"}
-      fontFamily="var(--font-roboto-mono)"
+      fontFamily="var(--font-secondary)"
       letterSpacing="0.15em"
       // color="var(--appColorDarkerGrey)"
       textTransform="uppercase"
@@ -185,7 +185,6 @@ function FrontPageDeviceList(props) {
             as="a"
             href={`${itemMainRoute}/?filters=${moreLinkFilterString}`}
             // fontSize="0.72rem"
-            fontFamily="var(--font-roboto-mono)"
             fontWeight={"bold"}
             letterSpacing="0.04em"
             borderRadius="6px"
@@ -220,7 +219,6 @@ function QuickLinksTag(props) {
       // href={`${itemMainRoute}/categories/${props?.category}`}
       href={`categories/${props?.category?.link}?filters=${encodeURIComponent(JSON.stringify({ "Staff Pick": true }))}&sorting=highestRated`}
       fontSize="0.72rem"
-      fontFamily="var(--font-roboto-mono)"
       fontWeight={"bold"}
       letterSpacing="0.04em"
       borderRadius="20px"

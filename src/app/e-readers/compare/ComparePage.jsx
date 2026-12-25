@@ -247,7 +247,7 @@ export default function ComparePage(props) {
           mb={"1rem"}
           // fontSize={"1.6rem"}
           fontWeight={"500"}
-          fontFamily="var(--font-roboto-mono)"
+          fontFamily="var(--font-primary)"
 
           // as="h1"
         >

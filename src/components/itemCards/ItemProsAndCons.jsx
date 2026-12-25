@@ -30,7 +30,7 @@ export default function ItemProsAndCons(props) {
               <Heading
                 as="h2"
                 fontSize={"lg"}
-                fontFamily={"var(--font-roboto-mono), Arial, sans-serif"}
+                fontFamily={"var(--font-primary), Arial, sans-serif"}
                 color="var(--appColorAccent)"
               >
                 {title}

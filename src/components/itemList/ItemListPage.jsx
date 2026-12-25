@@ -62,11 +62,11 @@ export default function ItemListPage(props) {
   const defaultPagination = {
     full: {
       from: 0,
-      to: 11,
+      to: 17,
     },
     recap: {
       from: 0,
-      to: 11,
+      to: 17,
     },
     preview: {
       from: 0,

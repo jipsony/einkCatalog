@@ -44,7 +44,6 @@ export default function FilterRecapTag(props) {
         userSelect={"none"}
         opacity={isLoading ? 0.3 : 1}
         as="a"
-        fontFamily="var(--font-roboto-mono)"
         fontWeight={"bold"}
         letterSpacing="0.04em"
         borderRadius="20px"

@@ -53,7 +53,6 @@ export default function ItemFullInfoPage(props) {
     <>
       <Stack
         direction={{ base: "column", [directionBreakpoint]: "row" }}
-        // fontFamily={"var(--font-roboto-mono), Arial, sans-serif"}
         rowGap={0}
         columnGap={"1rem"}
       >

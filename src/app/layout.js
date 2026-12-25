@@ -1,5 +1,5 @@
 import React from "react";
-import { Geist, Geist_Mono, Roboto_Mono, Lora } from "next/font/google";
+import { Geist, Geist_Mono, DM_Sans, Nunito, Roboto, Roboto_Mono, Lora } from "next/font/google";
 import "./globals.css";
 import { Provider } from "@/components/ui/provider";
 import AppHeader from "@/components/appHeader/AppHeader";
@@ -26,6 +26,26 @@ const robotoMono = Roboto_Mono({
   subsets: ["latin"],
 });
 
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",
+  subsets: ["latin"],
+});
+
+const nunito = Nunito({
+  variable: "--font-nunito",
+  subsets: ["latin"],
+});
+
+const roboto = Roboto({
+  variable: "--font-roboto",
+  subsets: ["latin"],
+});
+
+// const robotoSerif = Roboto_({
+//   variable: "--font-roboto-serif",
+//   subsets: ["latin"],
+// });
+
 const lora = Lora({
   variable: "--font-lora",
   subsets: ["latin"],
@@ -36,7 +56,7 @@ export default function RootLayout({ children, ...props }) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${robotoMono.variable} ${lora.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${robotoMono.variable} ${roboto.variable} ${dmSans.variable} ${nunito.variable} ${lora.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body
