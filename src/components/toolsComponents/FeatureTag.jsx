@@ -1,13 +1,14 @@
 import React from "react";
 import { Box } from "@chakra-ui/react";
 import { LuCheck } from "react-icons/lu";
-import { ImCheckmark, ImCross } from "react-icons/im";
+import { ImCheckmark, ImCross, ImQuestion } from "react-icons/im";
+import { FaQuestion } from "react-icons/fa";
 
 export default function FeatureTag({ label, value, detail }) {
   const isActive =
     value === true ||
     value === "true" ||
-    (value && value !== false && value !== "false" && value !== "");
+    (value && value !== false && value !== "false" && value !== "" && value !== "?");
 
   const accessibleLabel =
     value && value !== "?"
@@ -63,7 +64,8 @@ export default function FeatureTag({ label, value, detail }) {
           opacity={.4}
         >
           {/* <LuCheck size={14} fontWeight={800} /> */}
-          <ImCross size={10}></ImCross>
+          {value === "?" ? <FaQuestion/>:
+          <ImCross size={10}></ImCross>}
         </Box>
       )}
       {/* <Box
