@@ -11,6 +11,11 @@
       "s": "Upcoming"
     },
     {
+      "id": "xteink-x4-ultra",
+      "fullName": "Xteink X4 Ultra",
+      "s": "Upcoming"
+    },
+    {
       "id": "pocketbook-q",
       "fullName": "PocketBook Q",
       "s": "2026"
@@ -1429,6 +1434,14 @@
       "icon": "fa-building"
     },
     {
+      "id": "Xteink",
+      "fullName": "Xteink",
+      "specialType": "link",
+      "link": "/e-readers/brands/Xteink",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "Kindle",
       "fullName": "Kindle",
       "specialType": "link",
@@ -1449,14 +1462,6 @@
       "fullName": "Boox",
       "specialType": "link",
       "link": "/e-readers/brands/Boox",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Xteink",
-      "fullName": "Xteink",
-      "specialType": "link",
-      "link": "/e-readers/brands/Xteink",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -3545,6 +3550,11 @@
       "id": "xteink-x4-pro",
       "fullName": "Xteink X4 Pro",
       "s": "2026"
+    },
+    {
+      "id": "xteink-x4-ultra",
+      "fullName": "Xteink X4 Ultra",
+      "s": "Upcoming"
     }
   ]
 }

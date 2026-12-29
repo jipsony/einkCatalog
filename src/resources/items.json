@@ -189,6 +189,101 @@
     ]
   },
   {
+    "id": "xteink-x4-ultra",
+    "brand": "Xteink",
+    "name": "Xteink X4 Ultra",
+    "fullName": "Xteink X4 Ultra",
+    "releaseDate": "?",
+    "price": "?",
+    "screenSize": 4.5,
+    "resolution": "688 x 1144",
+    "screenType": "E Ink",
+    "operatingSystem": "Custom",
+    "androidVersion": null,
+    "dimensions": "69 x 112 x 5.9",
+    "weight": "?",
+    "cpu": "0.32 GHz | 3 cores",
+    "storage": "32 MB",
+    "ram": "16 MB",
+    "battery": "?",
+    "aspectRatio": "~3:5",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": "?",
+    "microphone": "?",
+    "browser": false,
+    "textToSpeech": "?",
+    "waterproof": "?",
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": "?",
+    "stylusSupport": false,
+    "audioOutput": "?",
+    "wirelessCharging": "?",
+    "cloudStorage": false,
+    "email": false,
+    "availability": "Upcoming",
+    "bookStore": false,
+    "libby": false,
+    "dimensionsH": 112,
+    "dimensionsL": 69,
+    "dimensionsW": 5.9,
+    "pixelDensity": 297,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "?",
+    "sizeCategory": "Compact",
+    "categories": [
+      "?",
+      "Compact",
+      "For Reading"
+    ],
+    "rating": 0.524,
+    "similar": [
+      "xteink-x4-classic",
+      "xteink-x4-pro",
+      "xteink-x4",
+      "xteink-x3",
+      "boox-picco",
+      "kindle-2024"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Small form factor makes it very portable"
+      },
+      {
+        "text": "Front light lets you read comfortably in the dark"
+      },
+      {
+        "text": "Slim design at only 5.9mm thick"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "4.5\" screen may be too small for some"
+      }
+    ]
+  },
+  {
     "id": "pocketbook-q",
     "brand": "PocketBook",
     "name": "PocketBook Q",
