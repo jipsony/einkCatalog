@@ -148,7 +148,7 @@ export default function ItemFullInfoCard(props) {
           // textTransform={"uppercase"}
           // letterSpacing={"1.5px"}
           fontSize={"lg"}
-          mb="1rem"
+          mb=".5rem"
         >
           <HStack mb={1} borderRadius={3} alignItems="center">
             {Icon && (
@@ -191,7 +191,7 @@ export default function ItemFullInfoCard(props) {
         // pb=".5rem"
         pt="1.4rem"
       >
-          <Stack rowGap={"2rem"}>
+          <Stack rowGap={"1rem"}>
 
         {Object.entries(sections).map(([sectionKey, section]) => (
           <Box key={sectionKey}>
