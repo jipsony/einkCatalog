@@ -1,6 +1,16 @@
 {
   "unsorted": [
     {
+      "id": "viwoods-aipaper-pro",
+      "fullName": "Viwoods AiPaper Pro",
+      "s": "Upcoming"
+    },
+    {
+      "id": "viwoods-aipaper-go",
+      "fullName": "Viwoods AiPaper Go",
+      "s": "Upcoming"
+    },
+    {
       "id": "pocketbook-verta-color",
       "fullName": "PocketBook Verta Color",
       "s": "Upcoming"
@@ -11,6 +21,11 @@
       "s": "Upcoming"
     },
     {
+      "id": "penstar-enote-mini",
+      "fullName": "Penstar eNote Mini",
+      "s": "Upcoming"
+    },
+    {
       "id": "xteink-x4-ultra",
       "fullName": "Xteink X4 Ultra",
       "s": "Upcoming"
@@ -18,6 +33,11 @@
     {
       "id": "pocketbook-q",
       "fullName": "PocketBook Q",
+      "s": "2026"
+    },
+    {
+      "id": "musnap-air-pro",
+      "fullName": "Musnap Air Pro",
       "s": "2026"
     },
     {
@@ -56,6 +76,11 @@
       "s": "2026"
     },
     {
+      "id": "penstar-enote-pro-bw",
+      "fullName": "Penstar eNote Pro BW",
+      "s": "2026"
+    },
+    {
       "id": "metalio-e-ink-4-plus",
       "fullName": "Metalio E Ink 4 Plus",
       "s": "2026"
@@ -88,6 +113,21 @@
     {
       "id": "xteink-x4-classic",
       "fullName": "Xteink X4 Classic",
+      "s": "2026"
+    },
+    {
+      "id": "bigme-b6-pro",
+      "fullName": "Bigme B6 Pro",
+      "s": "2026"
+    },
+    {
+      "id": "bigme-b1051-ultra",
+      "fullName": "Bigme B1051 Ultra",
+      "s": "2026"
+    },
+    {
+      "id": "meebook-e6",
+      "fullName": "Meebook E6",
       "s": "2026"
     },
     {
@@ -186,6 +226,11 @@
       "s": "2026"
     },
     {
+      "id": "bigme-b10-bw",
+      "fullName": "Bigme B10 BW",
+      "s": "2026"
+    },
+    {
       "id": "bigme-hibreak-plus",
       "fullName": "Bigme Hibreak Plus",
       "s": "2026"
@@ -198,6 +243,11 @@
     {
       "id": "xteink-x3",
       "fullName": "Xteink X3",
+      "s": "2026"
+    },
+    {
+      "id": "veidoo-e60",
+      "fullName": "Veidoo E60",
       "s": "2026"
     },
     {
@@ -293,6 +343,11 @@
     {
       "id": "bemi-cognita-tab-6",
       "fullName": "Bemi Cognita Tab 6",
+      "s": "2025"
+    },
+    {
+      "id": "veidoo-e10",
+      "fullName": "Veidoo E10",
       "s": "2025"
     },
     {
@@ -406,6 +461,11 @@
       "s": "2025"
     },
     {
+      "id": "minimal-phone-1",
+      "fullName": "Minimal Phone 1",
+      "s": "2025"
+    },
+    {
       "id": "spc-dickens-light-2-pro",
       "fullName": "SPC Dickens Light 2 Pro",
       "s": "2025"
@@ -413,11 +473,6 @@
     {
       "id": "xteink-x4",
       "fullName": "Xteink X4",
-      "s": "2025"
-    },
-    {
-      "id": "m5stack-papers3",
-      "fullName": "M5Stack PaperS3",
       "s": "2025"
     },
     {
@@ -1426,6 +1481,14 @@
       "s": "2007"
     },
     {
+      "id": "Viwoods",
+      "fullName": "Viwoods",
+      "specialType": "link",
+      "link": "/e-readers/brands/Viwoods",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "PocketBook",
       "fullName": "PocketBook",
       "specialType": "link",
@@ -1434,10 +1497,26 @@
       "icon": "fa-building"
     },
     {
+      "id": "Penstar",
+      "fullName": "Penstar",
+      "specialType": "link",
+      "link": "/e-readers/brands/Penstar",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "Xteink",
       "fullName": "Xteink",
       "specialType": "link",
       "link": "/e-readers/brands/Xteink",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Musnap",
+      "fullName": "Musnap",
+      "specialType": "link",
+      "link": "/e-readers/brands/Musnap",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1466,18 +1545,26 @@
       "icon": "fa-building"
     },
     {
-      "id": "Eegoread",
-      "fullName": "Eegoread",
-      "specialType": "link",
-      "link": "/e-readers/brands/Eegoread",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
       "id": "Bigme",
       "fullName": "Bigme",
       "specialType": "link",
       "link": "/e-readers/brands/Bigme",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Meebook",
+      "fullName": "Meebook",
+      "specialType": "link",
+      "link": "/e-readers/brands/Meebook",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "Eegoread",
+      "fullName": "Eegoread",
+      "specialType": "link",
+      "link": "/e-readers/brands/Eegoread",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1506,10 +1593,10 @@
       "icon": "fa-building"
     },
     {
-      "id": "Musnap",
-      "fullName": "Musnap",
+      "id": "Veidoo",
+      "fullName": "Veidoo",
       "specialType": "link",
-      "link": "/e-readers/brands/Musnap",
+      "link": "/e-readers/brands/Veidoo",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1538,14 +1625,6 @@
       "icon": "fa-building"
     },
     {
-      "id": "Penstar",
-      "fullName": "Penstar",
-      "specialType": "link",
-      "link": "/e-readers/brands/Penstar",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
       "id": "Famue",
       "fullName": "Famue",
       "specialType": "link",
@@ -1558,22 +1637,6 @@
       "fullName": "InkBOOK",
       "specialType": "link",
       "link": "/e-readers/brands/InkBOOK",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Viwoods",
-      "fullName": "Viwoods",
-      "specialType": "link",
-      "link": "/e-readers/brands/Viwoods",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Veidoo",
-      "fullName": "Veidoo",
-      "specialType": "link",
-      "link": "/e-readers/brands/Veidoo",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1594,18 +1657,18 @@
       "icon": "fa-building"
     },
     {
-      "id": "SPC",
-      "fullName": "SPC",
+      "id": "Minimal",
+      "fullName": "Minimal",
       "specialType": "link",
-      "link": "/e-readers/brands/SPC",
+      "link": "/e-readers/brands/Minimal",
       "prefix": "Brand",
       "icon": "fa-building"
     },
     {
-      "id": "M5Stack",
-      "fullName": "M5Stack",
+      "id": "SPC",
+      "fullName": "SPC",
       "specialType": "link",
-      "link": "/e-readers/brands/M5Stack",
+      "link": "/e-readers/brands/SPC",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1622,14 +1685,6 @@
       "fullName": "MobiScribe",
       "specialType": "link",
       "link": "/e-readers/brands/MobiScribe",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Meebook",
-      "fullName": "Meebook",
-      "specialType": "link",
-      "link": "/e-readers/brands/Meebook",
       "prefix": "Brand",
       "icon": "fa-building"
     },
@@ -1851,6 +1906,11 @@
       "s": "2026"
     },
     {
+      "id": "bigme-b10-bw",
+      "fullName": "Bigme B10 BW",
+      "s": "2026"
+    },
+    {
       "id": "bigme-b1051",
       "fullName": "Bigme B1051",
       "s": "2024"
@@ -1859,6 +1919,11 @@
       "id": "bigme-b1051-lite",
       "fullName": "Bigme B1051 Lite",
       "s": "2024"
+    },
+    {
+      "id": "bigme-b1051-ultra",
+      "fullName": "Bigme B1051 Ultra",
+      "s": "2026"
     },
     {
       "id": "bigme-b1051c",
@@ -1883,6 +1948,11 @@
     {
       "id": "bigme-b6-bw",
       "fullName": "Bigme B6 BW",
+      "s": "2026"
+    },
+    {
+      "id": "bigme-b6-pro",
+      "fullName": "Bigme B6 Pro",
       "s": "2026"
     },
     {
@@ -2853,25 +2923,17 @@
       "s": "2023"
     },
     {
-      "id": "M5Stack",
-      "fullName": "M5Stack",
-      "specialType": "link",
-      "link": "/e-readers/brands/M5Stack",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "m5stack-papers3",
-      "fullName": "M5Stack PaperS3",
-      "s": "2025"
-    },
-    {
       "id": "Meebook",
       "fullName": "Meebook",
       "specialType": "link",
       "link": "/e-readers/brands/Meebook",
       "prefix": "Brand",
       "icon": "fa-building"
+    },
+    {
+      "id": "meebook-e6",
+      "fullName": "Meebook E6",
+      "s": "2026"
     },
     {
       "id": "meebook-m103",
@@ -2935,6 +2997,19 @@
       "id": "metalio-e-ink-4",
       "fullName": "Metalio E-Ink 4",
       "s": "2026"
+    },
+    {
+      "id": "Minimal",
+      "fullName": "Minimal",
+      "specialType": "link",
+      "link": "/e-readers/brands/Minimal",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
+      "id": "minimal-phone-1",
+      "fullName": "Minimal Phone 1",
+      "s": "2025"
     },
     {
       "id": "Moaan",
@@ -3007,6 +3082,11 @@
       "link": "/e-readers/brands/Musnap",
       "prefix": "Brand",
       "icon": "fa-building"
+    },
+    {
+      "id": "musnap-air-pro",
+      "fullName": "Musnap Air Pro",
+      "s": "2026"
     },
     {
       "id": "musnap-aura-c",
@@ -3161,9 +3241,19 @@
       "s": "2025"
     },
     {
+      "id": "penstar-enote-mini",
+      "fullName": "Penstar eNote Mini",
+      "s": "Upcoming"
+    },
+    {
       "id": "penstar-enote-pro",
       "fullName": "Penstar eNote Pro",
       "s": "2025"
+    },
+    {
+      "id": "penstar-enote-pro-bw",
+      "fullName": "Penstar eNote Pro BW",
+      "s": "2026"
     },
     {
       "id": "PocketBook",
@@ -3430,9 +3520,19 @@
       "icon": "fa-building"
     },
     {
+      "id": "veidoo-e10",
+      "fullName": "Veidoo E10",
+      "s": "2025"
+    },
+    {
       "id": "veidoo-e5",
       "fullName": "Veidoo E5",
       "s": "2023"
+    },
+    {
+      "id": "veidoo-e60",
+      "fullName": "Veidoo E60",
+      "s": "2026"
     },
     {
       "id": "veidoo-e8",
@@ -3491,9 +3591,19 @@
       "s": "2024"
     },
     {
+      "id": "viwoods-aipaper-go",
+      "fullName": "Viwoods AiPaper Go",
+      "s": "Upcoming"
+    },
+    {
       "id": "viwoods-aipaper-mini",
       "fullName": "Viwoods AiPaper Mini",
       "s": "2024"
+    },
+    {
+      "id": "viwoods-aipaper-pro",
+      "fullName": "Viwoods AiPaper Pro",
+      "s": "Upcoming"
     },
     {
       "id": "viwoods-aipaper-reader",

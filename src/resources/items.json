@@ -1,5 +1,205 @@
 [
   {
+    "id": "viwoods-aipaper-pro",
+    "brand": "Viwoods",
+    "name": "Viwoods AiPaper Pro",
+    "fullName": "Viwoods AiPaper Pro",
+    "releaseDate": "2026 / 12",
+    "price": 579,
+    "screenSize": 10.65,
+    "resolution": "1920 x 2560",
+    "screenType": "E Ink Carta 1300",
+    "operatingSystem": "Android",
+    "androidVersion": "16",
+    "dimensions": "178 x 247 x 4.3",
+    "weight": 302,
+    "cpu": "2.6 GHz | 8 cores",
+    "storage": "128 GB",
+    "ram": "4 GB",
+    "battery": "4100 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": false,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": false,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": false,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": false,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Upcoming",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 247,
+    "dimensionsL": 178,
+    "dimensionsW": 4.3,
+    "pixelDensity": 300,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.599,
+    "similar": [
+      "viwoods-aipaper",
+      "viwoods-aipaper-go",
+      "viwoods-aipaper-mini",
+      "boox-note-air-3",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro"
+    ],
+    "pros": [
+      {
+        "text": "High resolution display"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Big 4100 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Slim design at only 4.3mm thick"
+      },
+      {
+        "text": "Big screen makes reading easier, especially for documents and illustrated content"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No front light, requires external lighting to read in the dark"
+      },
+      {
+        "text": "No SD card slot, limited to built-in storage"
+      }
+    ]
+  },
+  {
+    "id": "viwoods-aipaper-go",
+    "brand": "Viwoods",
+    "name": "Viwoods AiPaper Go",
+    "fullName": "Viwoods AiPaper Go",
+    "releaseDate": "2026 / 12",
+    "price": 469,
+    "screenSize": 8.2,
+    "resolution": "1440 x 1920",
+    "screenType": "E Ink Carta 1300",
+    "operatingSystem": "Android",
+    "androidVersion": "16",
+    "dimensions": "138 x 191 x 5.1",
+    "weight": 232,
+    "cpu": "2.6 GHz | 8 cores",
+    "storage": "64 GB",
+    "ram": "4 GB",
+    "battery": "2520 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": false,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": false,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": false,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Upcoming",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 191,
+    "dimensionsL": 138,
+    "dimensionsW": 5.1,
+    "pixelDensity": 293,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.661,
+    "similar": [
+      "viwoods-aipaper-pro",
+      "viwoods-aipaper-mini",
+      "musnap-air-pro",
+      "viwoods-aipaper",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Big 2520 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Slim design at only 5.1mm thick"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No expandable storage"
+      }
+    ]
+  },
+  {
     "id": "pocketbook-verta-color",
     "brand": "PocketBook",
     "name": "PocketBook Verta Color",
@@ -189,6 +389,108 @@
     ]
   },
   {
+    "id": "penstar-enote-mini",
+    "brand": "Penstar",
+    "name": "Penstar eNote Mini",
+    "fullName": "Penstar eNote Mini",
+    "releaseDate": "2026 / 11",
+    "price": 339,
+    "screenSize": 7.8,
+    "resolution": "1404 x 1872",
+    "screenType": "E Ink",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": "151.2 x 182.8 x 5.3",
+    "weight": 279,
+    "cpu": "2.2 GHz | 8 cores",
+    "storage": "64 GB",
+    "ram": "4 GB",
+    "battery": "3000 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": false,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": false,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": false,
+    "pageTurnButtons": true,
+    "automaticRotation": "?",
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Upcoming",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 182.8,
+    "dimensionsL": 151.2,
+    "dimensionsW": 5.3,
+    "pixelDensity": 300,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Mid-Range",
+      "Medium",
+      "For Reading",
+      "For Note-taking"
+    ],
+    "rating": 0.578,
+    "similar": [
+      "penstar-enote",
+      "mobiscribe-the-origin",
+      "nook-1st-edition",
+      "bigme-s6",
+      "remarkable-2",
+      "boox-go-103"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 300 PPI screen"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 3000 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Slim design at only 5.3mm thick"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No front light, requires external lighting to read in the dark"
+      },
+      {
+        "text": "No touchscreen, navigation relies entirely on physical buttons"
+      }
+    ]
+  },
+  {
     "id": "xteink-x4-ultra",
     "brand": "Xteink",
     "name": "Xteink X4 Ultra",
@@ -238,6 +540,7 @@
     "pixelDensity": 297,
     "wifiVersion": "No WiFi",
     "bluetoothVersion": "No Bluetooth",
+    "showInacurracyDisclaimer": true,
     "priceCategory": "?",
     "sizeCategory": "Compact",
     "categories": [
@@ -378,6 +681,102 @@
         "text": "No expandable storage"
       }
     ]
+  },
+  {
+    "id": "musnap-air-pro",
+    "brand": "Musnap",
+    "name": "Musnap Air Pro",
+    "fullName": "Musnap Air Pro",
+    "releaseDate": "2026 / 11",
+    "price": 523.99,
+    "screenSize": 8.2,
+    "resolution": "1440 x 1920",
+    "screenType": "E Ink Carta 1300",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": "149.1 x 188 x 5.5",
+    "weight": 270,
+    "cpu": null,
+    "storage": "64 GB",
+    "ram": "4 GB",
+    "battery": "2600 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 188,
+    "dimensionsL": 149.1,
+    "dimensionsW": 5.5,
+    "pixelDensity": 293,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.737,
+    "similar": [
+      "viwoods-aipaper-go",
+      "musnap-x",
+      "viwoods-aipaper-pro",
+      "viwoods-aipaper-mini",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 2600 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Slim design at only 5.5mm thick"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": []
   },
   {
     "id": "kindle-colorsoft-2-signature-edition",
@@ -1026,6 +1425,112 @@
     ]
   },
   {
+    "id": "penstar-enote-pro-bw",
+    "brand": "Penstar",
+    "name": "Penstar eNote Pro BW",
+    "fullName": "Penstar eNote Pro BW",
+    "releaseDate": "2026 / 10",
+    "price": 529,
+    "screenSize": 10.3,
+    "resolution": "1860 x 2480",
+    "screenType": "E Ink Carta 1200",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": "197 x 232.5 x 5.8",
+    "weight": 430,
+    "cpu": "2.2 GHz | 8 cores",
+    "storage": "128 GB",
+    "ram": "4 GB",
+    "battery": "6500 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": false,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": false,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": false,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 232.5,
+    "dimensionsL": 197,
+    "dimensionsW": 5.8,
+    "pixelDensity": 301,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.631,
+    "similar": [
+      "boox-go-103-gen-ii",
+      "boox-go-103-gen-ii-lumi",
+      "boox-note-air-3",
+      "boox-note-air-2",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 301 PPI screen"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Big 6500 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Slim design at only 5.8mm thick"
+      },
+      {
+        "text": "Large 10.3\" screen, ideal for PDFs and comics"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No front light, requires external lighting to read in the dark"
+      },
+      {
+        "text": "Heavy device at 430g"
+      },
+      {
+        "text": "No expandable storage"
+      }
+    ]
+  },
+  {
     "id": "metalio-e-ink-4-plus",
     "brand": "Metalio",
     "name": "Metalio E Ink 4 Plus",
@@ -1085,10 +1590,10 @@
     ],
     "rating": 0.582,
     "similar": [
-      "m5stack-papers3",
       "famue-bf07",
       "obook-5",
       "metalio-e-ink-4",
+      "spc-dickens-light-pro",
       "boox-palma-2",
       "xteink-x4"
     ],
@@ -1281,7 +1786,7 @@
       "boox-note-air-3-c",
       "boox-note-air-5-c",
       "boox-note-air-4-c",
-      "bigme-b10",
+      "bigme-b1051-ultra",
       "boox-tab-ultra-c-pro"
     ],
     "pros": [
@@ -1391,7 +1896,7 @@
       "boox-tab-ultra-c",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro",
-      "bigme-b10"
+      "bigme-b1051-ultra"
     ],
     "pros": [
       {
@@ -1722,6 +2227,293 @@
         "text": "Small 920 mAh battery, may require more frequent charging than other e-readers"
       }
     ]
+  },
+  {
+    "id": "bigme-b6-pro",
+    "brand": "Bigme",
+    "name": "Bigme B6 Pro",
+    "fullName": "Bigme B6 Pro",
+    "releaseDate": "2026 / 08",
+    "price": 269,
+    "screenSize": 6,
+    "resolution": "1072 x 1448",
+    "screenType": "E Ink Kaleido 3",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": "108 x 149 x 7",
+    "weight": 176,
+    "cpu": "2.6 GHz | 8 cores",
+    "storage": "256 GB",
+    "ram": "8 GB",
+    "battery": "2120 mAh",
+    "aspectRatio": "~3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": true,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": true,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 149,
+    "dimensionsL": 108,
+    "dimensionsW": 7,
+    "pixelDensity": 300,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Mid-Range",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.747,
+    "similar": [
+      "bigme-b7",
+      "bigme-b7-pro",
+      "bigme-b751c-s",
+      "boox-go-103",
+      "kobo-libra-colour",
+      "boox-go-color-7-gen-ii"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 300 PPI screen"
+      },
+      {
+        "text": "Color screen is great for comics, magazines, and illustrated books"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 2120 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": []
+  },
+  {
+    "id": "bigme-b1051-ultra",
+    "brand": "Bigme",
+    "name": "Bigme B1051 Ultra",
+    "fullName": "Bigme B1051 Ultra",
+    "releaseDate": "2026 / 08",
+    "price": 499,
+    "screenSize": 10.3,
+    "resolution": "1860 x 2480",
+    "screenType": "E Ink Kaleido 3",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": null,
+    "weight": null,
+    "cpu": "2.6 GHz | 8 cores",
+    "storage": "128 GB",
+    "ram": "6 GB",
+    "battery": "6900 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": true,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "pixelDensity": 301,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.74,
+    "similar": [
+      "bigme-b10",
+      "bigme-guoyue-k3-color",
+      "bigme-inknote-color",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro",
+      "boox-note-air-6-c"
+    ],
+    "pros": [
+      {
+        "text": "High resolution display"
+      },
+      {
+        "text": "Color screen is great for comics, magazines, and illustrated books"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 6900 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Front light lets you read comfortably in the dark"
+      },
+      {
+        "text": "Big screen makes reading easier, especially for documents and illustrated content"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": []
+  },
+  {
+    "id": "meebook-e6",
+    "brand": "Meebook",
+    "name": "Meebook E6",
+    "fullName": "Meebook E6",
+    "releaseDate": "2026 / 07",
+    "price": 199,
+    "screenSize": 6,
+    "resolution": "1072 x 1448",
+    "screenType": "E Ink Carta 1300",
+    "operatingSystem": "Android",
+    "androidVersion": "11",
+    "dimensions": null,
+    "weight": 180,
+    "cpu": "1.8 GHz | 4 cores",
+    "storage": "32 GB",
+    "ram": "3 GB",
+    "battery": "2200 mAh",
+    "aspectRatio": "~3:4",
+    "screenLight": true,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": "?",
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": false,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "pixelDensity": 300,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Mid-Range",
+      "Medium",
+      "For Reading",
+      "Kindle Alternative"
+    ],
+    "rating": 0.627,
+    "similar": [
+      "meebook-p6",
+      "meebook-m6",
+      "meebook-m7",
+      "musnap-neo-2",
+      "kobo-clara-bw",
+      "boox-page"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 300 PPI screen"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 2200 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": []
   },
   {
     "id": "xteink-x4-pro",
@@ -2074,8 +2866,8 @@
       "kindle-scribe-3",
       "kindle-scribe-colorsoft",
       "kindle-scribe-2024",
+      "bigme-b10-bw",
       "bigme-b10",
-      "bigme-inknote",
       "boox-tab-ultra-c-pro"
     ],
     "pros": [
@@ -2958,7 +3750,7 @@
       "boox-palma-2-pro",
       "bigme-hibreak-pro",
       "bigme-hibreak-plus",
-      "bigme-b10",
+      "bigme-b1051-ultra",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro"
     ],
@@ -3463,9 +4255,9 @@
     "rating": 0.606,
     "similar": [
       "musnap-neo",
+      "meebook-e6",
       "musnap-neo-2c",
       "boox-go-6",
-      "musnap-ocean",
       "kobo-clara-bw",
       "boox-page"
     ],
@@ -3595,6 +4387,112 @@
       },
       {
         "text": "No SD card slot, limited to built-in storage"
+      }
+    ]
+  },
+  {
+    "id": "bigme-b10-bw",
+    "brand": "Bigme",
+    "name": "Bigme B10 BW",
+    "fullName": "Bigme B10 BW",
+    "releaseDate": "2026 / 02",
+    "price": 579,
+    "screenSize": 10.3,
+    "resolution": "1860 x 2480",
+    "screenType": "E Ink",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": "196 x 225 x 6.1",
+    "weight": 438,
+    "cpu": "2.6 GHz | 8 cores",
+    "storage": "256 GB",
+    "ram": "8 GB",
+    "battery": "6900 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": true,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": true,
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 225,
+    "dimensionsL": 196,
+    "dimensionsW": 6.1,
+    "pixelDensity": 301,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.699,
+    "similar": [
+      "bigme-inknote",
+      "bigme-inknote-color",
+      "bigme-b1051-ultra",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro",
+      "huion-ink-eb1010"
+    ],
+    "pros": [
+      {
+        "text": "Sharp text thanks to the 301 PPI screen"
+      },
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 6900 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Slim design at only 6.1mm thick"
+      },
+      {
+        "text": "Large 10.3\" screen, ideal for PDFs and comics"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "Heavy device at 438g"
       }
     ]
   },
@@ -3891,6 +4789,99 @@
       },
       {
         "text": "Small 650 mAh battery, may require more frequent charging than other e-readers"
+      }
+    ]
+  },
+  {
+    "id": "veidoo-e60",
+    "brand": "Veidoo",
+    "name": "Veidoo E60",
+    "fullName": "Veidoo E60",
+    "releaseDate": "2026 / 01",
+    "price": 89.99,
+    "screenSize": 6,
+    "resolution": "758 x 1024",
+    "screenType": "E Ink",
+    "operatingSystem": "Android",
+    "androidVersion": null,
+    "dimensions": "109 x 148 x 7",
+    "weight": 153,
+    "cpu": null,
+    "storage": "32 GB",
+    "ram": "1 GB",
+    "battery": "3050 mAh",
+    "aspectRatio": "~3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": "?",
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": true,
+    "browser": "?",
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": false,
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": "?",
+    "email": "?",
+    "availability": "Available",
+    "bookStore": true,
+    "libby": false,
+    "dimensionsH": 148,
+    "dimensionsL": 109,
+    "dimensionsW": 7,
+    "pixelDensity": 212,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Budget",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Budget",
+      "Medium",
+      "For Reading",
+      "Kindle Alternative"
+    ],
+    "rating": 0.56,
+    "similar": [
+      "veidoo-e5",
+      "bigme-read",
+      "bigme-b6-bw",
+      "bemi-cognita-tab-5",
+      "pocketbook-verse-pro-color",
+      "boox-page"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 3050 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Adjustable front light for comfortable reading in any lighting"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "Low resolution screen, text is as sharp as on some other devices"
       }
     ]
   },
@@ -4369,9 +5360,9 @@
     "rating": 0.555,
     "similar": [
       "musnap-x",
+      "musnap-air-pro",
       "kobo-elipsa",
       "kobo-elipsa-2e",
-      "boox-note-air-3",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro"
     ],
@@ -5247,10 +6238,10 @@
     ],
     "rating": 0.606,
     "similar": [
+      "musnap-air-pro",
       "viwoods-aipaper",
+      "viwoods-aipaper-pro",
       "musnap-aura-c",
-      "boox-note-air-2-plus",
-      "boox-go-103-gen-ii",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro"
     ],
@@ -5353,10 +6344,10 @@
     ],
     "rating": 0.655,
     "similar": [
+      "veidoo-e10",
       "geniatech-kloudnote-slim",
       "bookeen-nota",
       "bigme-inknote-s",
-      "bigme-b1051-lite",
       "kobo-libra-colour",
       "boox-go-103"
     ],
@@ -5788,6 +6779,106 @@
     ]
   },
   {
+    "id": "veidoo-e10",
+    "brand": "Veidoo",
+    "name": "Veidoo E10",
+    "fullName": "Veidoo E10",
+    "releaseDate": "2025 / 07",
+    "price": 245.99,
+    "screenSize": 10.3,
+    "resolution": "1404 x 1872",
+    "screenType": "E Ink",
+    "operatingSystem": "Android",
+    "androidVersion": "11",
+    "dimensions": "185.4 x 226.1 x 12.7",
+    "weight": 416,
+    "cpu": "1.8 GHz | 4 cores",
+    "storage": "64 GB",
+    "ram": "4 GB",
+    "battery": "5000 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": false,
+    "warmLight": false,
+    "colorDisplay": false,
+    "darkMode": "?",
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": false,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": true,
+    "microphone": false,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": false,
+    "automaticRotation": "?",
+    "stylusSupport": true,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Available",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 226.1,
+    "dimensionsL": 185.4,
+    "dimensionsW": 12.7,
+    "pixelDensity": 227,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "Mid-Range",
+    "sizeCategory": "Medium",
+    "categories": [
+      "Mid-Range",
+      "Medium",
+      "For Reading",
+      "For Note-taking",
+      "Kindle Alternative"
+    ],
+    "rating": 0.538,
+    "similar": [
+      "veidoo-e8",
+      "huion-ink-eb1011",
+      "bookeen-nota",
+      "bigme-inknote-s",
+      "kobo-libra-colour",
+      "boox-go-103"
+    ],
+    "pros": [
+      {
+        "text": "Stylus support is great for annotations and note-taking"
+      },
+      {
+        "text": "Big 5000 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Large 10.3\" screen, ideal for PDFs and comics"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "No front light, requires external lighting to read in the dark"
+      },
+      {
+        "text": "No physical page turn buttons, all navigation is done via the touchscreen"
+      },
+      {
+        "text": "Heavy device at 416g"
+      },
+      {
+        "text": "No expandable storage"
+      }
+    ]
+  },
+  {
     "id": "kindle-colorsoft",
     "brand": "Kindle",
     "name": "Kindle Colorsoft",
@@ -5942,10 +7033,10 @@
     ],
     "rating": 0.597,
     "similar": [
+      "penstar-enote-pro-bw",
       "penstar-enote-pro",
       "boox-go-103-gen-ii",
       "boox-go-103-gen-ii-lumi",
-      "bigme-b1051",
       "boox-tab-ultra-c-pro",
       "kindle-scribe-2024"
     ],
@@ -6159,10 +7250,10 @@
     ],
     "rating": 0.474,
     "similar": [
-      "m5stack-papers3",
       "famue-bf01",
       "eegoread-a4",
       "eegoread-a4-lite",
+      "xteink-x3",
       "boox-palma",
       "xteink-x4"
     ],
@@ -6262,8 +7353,8 @@
       "bigme-b7",
       "bigme-b7-pro",
       "bigme-b751c",
-      "musnap-ocean-c",
       "boox-go-103",
+      "musnap-ocean-c",
       "kobo-libra-colour"
     ],
     "pros": [
@@ -7351,10 +8442,10 @@
     ],
     "rating": 0.64,
     "similar": [
+      "veidoo-e10",
       "boox-go-color-7-gen-ii",
       "bigme-inknote-s",
       "huion-ink-eb1011",
-      "bigme-b751c-s",
       "kobo-libra-colour",
       "boox-go-103"
     ],
@@ -7942,6 +9033,102 @@
     ]
   },
   {
+    "id": "minimal-phone-1",
+    "brand": "Minimal",
+    "name": "Minimal Phone 1",
+    "fullName": "Minimal Phone 1",
+    "releaseDate": "2025 / 02",
+    "price": 499,
+    "screenSize": 4.3,
+    "resolution": "600 x 800",
+    "screenType": "E Ink",
+    "operatingSystem": "Android",
+    "androidVersion": "14",
+    "dimensions": "79 x 144 x 8.6",
+    "weight": 165,
+    "cpu": "2.2 GHz | 8 cores",
+    "storage": "128 GB",
+    "ram": "6 GB",
+    "battery": "3000 mAh",
+    "aspectRatio": "3:4",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": true,
+    "speakers": true,
+    "microphone": true,
+    "browser": true,
+    "textToSpeech": true,
+    "waterproof": false,
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": false,
+    "stylusSupport": false,
+    "audioOutput": true,
+    "wirelessCharging": true,
+    "cloudStorage": true,
+    "email": true,
+    "availability": "Discontinued",
+    "bookStore": true,
+    "libby": true,
+    "dimensionsH": 144,
+    "dimensionsL": 79,
+    "dimensionsW": 8.6,
+    "pixelDensity": 233,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "priceCategory": "High-End",
+    "sizeCategory": "Medium",
+    "categories": [
+      "High-End",
+      "Medium",
+      "For Reading",
+      "Kindle Alternative"
+    ],
+    "rating": 0.683,
+    "similar": [
+      "dasung-not-ereader-078",
+      "dasung-not-ereader-103",
+      "bigme-inknote",
+      "bigme-b10-bw",
+      "boox-note-air-4-c",
+      "boox-tab-ultra-c-pro"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Big 3000 mAh battery, weeks of reading on a single charge"
+      },
+      {
+        "text": "Small form factor makes it very portable"
+      },
+      {
+        "text": "Front light lets you read comfortably in the dark"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "4.3\" screen may be too small for some"
+      }
+    ]
+  },
+  {
     "id": "spc-dickens-light-2-pro",
     "brand": "SPC",
     "name": "SPC Dickens Light 2 Pro",
@@ -8140,105 +9327,6 @@
     ]
   },
   {
-    "id": "m5stack-papers3",
-    "brand": "M5Stack",
-    "name": "M5Stack PaperS3",
-    "fullName": "M5Stack PaperS3",
-    "releaseDate": "2025",
-    "price": 59,
-    "screenSize": 4.7,
-    "resolution": "540 x 960",
-    "screenType": "E Ink",
-    "operatingSystem": "Custom",
-    "androidVersion": null,
-    "dimensions": "67 x 121.5 x 7.7",
-    "weight": 89,
-    "cpu": "0.24 GHz",
-    "storage": "0.016 GB",
-    "ram": "8 MB",
-    "battery": "1800 mAh",
-    "aspectRatio": "9:16",
-    "screenLight": false,
-    "warmLight": false,
-    "colorDisplay": false,
-    "darkMode": true,
-    "wifi": true,
-    "bluetooth": false,
-    "sdCard": true,
-    "usbc": true,
-    "mobileData": false,
-    "speakers": false,
-    "microphone": false,
-    "browser": false,
-    "textToSpeech": false,
-    "waterproof": false,
-    "touchscreen": true,
-    "pageTurnButtons": false,
-    "automaticRotation": true,
-    "stylusSupport": false,
-    "audioOutput": false,
-    "wirelessCharging": false,
-    "cloudStorage": false,
-    "email": false,
-    "availability": "Discontinued",
-    "bookStore": false,
-    "libby": false,
-    "dimensionsH": 121.5,
-    "dimensionsL": 67,
-    "dimensionsW": 7.7,
-    "pixelDensity": 234,
-    "wifiVersion": "No WiFi",
-    "bluetoothVersion": "No Bluetooth",
-    "priceCategory": "Budget",
-    "sizeCategory": "Compact",
-    "categories": [
-      "Budget",
-      "Compact",
-      "For Reading",
-      "Phone-Like"
-    ],
-    "rating": 0.437,
-    "similar": [
-      "famue-bf07",
-      "xteink-x4-pro",
-      "xteink-x4",
-      "xteink-x4-classic",
-      "metalio-e-ink-4",
-      "boox-palma"
-    ],
-    "pros": [
-      {
-        "text": "Budget-friendly"
-      },
-      {
-        "text": "Expandable storage via SD card"
-      },
-      {
-        "text": "Good 1800 mAh battery for everyday use"
-      },
-      {
-        "text": "Small form factor makes it very portable"
-      },
-      {
-        "text": "WiFi support makes it easier to access your content"
-      }
-    ],
-    "cons": [
-      {
-        "text": "No front light, requires external lighting to read in the dark"
-      },
-      {
-        "text": "No physical page turn buttons, all navigation is done via the touchscreen"
-      },
-      {
-        "text": "4.7\" screen may be too small for some"
-      },
-      {
-        "text": "No Bluetooth, can't connect wireless headphones for audiobooks"
-      }
-    ]
-  },
-  {
     "id": "boox-note-max",
     "brand": "Boox",
     "name": "Boox Note Max",
@@ -8408,7 +9496,7 @@
       "huion-ink-eb1010",
       "iflytek-ainote-2",
       "bigme-inknote",
-      "iflytek-ainote-air-2",
+      "bigme-b10-bw",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c"
     ],
@@ -9991,7 +11079,7 @@
       "boox-poke-4-lite",
       "boox-poke-5",
       "bemi-cognita-tab-6",
-      "musnap-neo",
+      "meebook-e6",
       "kobo-clara-bw",
       "boox-page"
     ],
@@ -10385,10 +11473,10 @@
     ],
     "rating": 0.599,
     "similar": [
+      "viwoods-aipaper-pro",
       "viwoods-aipaper-mini",
+      "viwoods-aipaper-go",
       "musnap-x",
-      "boox-note-air-2-plus",
-      "bigme-b1051",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c"
     ],
@@ -10492,9 +11580,9 @@
     "rating": 0.605,
     "similar": [
       "viwoods-aipaper",
+      "viwoods-aipaper-go",
+      "viwoods-aipaper-pro",
       "bigme-b1051",
-      "iflytek-ainote-air-2",
-      "boox-note-air-3",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c"
     ],
@@ -11526,10 +12614,10 @@
     ],
     "rating": 0.578,
     "similar": [
+      "penstar-enote-mini",
       "mobiscribe-the-origin",
       "lenovo-smart-paper",
       "bigme-b1051-lite",
-      "nook-glowlight-4e",
       "remarkable-2",
       "boox-go-103"
     ],
@@ -12397,8 +13485,8 @@
     "similar": [
       "boox-note-air-2-plus",
       "bigme-inknote",
+      "bigme-b10-bw",
       "iflytek-ainote-2",
-      "bigme-inknote-color-lite",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c"
     ],
@@ -12501,7 +13589,7 @@
       "iflytek-ainote-air-2",
       "huion-ink-eb1010",
       "bigme-inknote",
-      "paperslate-pro",
+      "bigme-b10-bw",
       "boox-tab-ultra-c-pro",
       "boox-note-air-4-c"
     ],
@@ -15178,8 +16266,8 @@
     "similar": [
       "geniatech-kloudnote-s",
       "geniatech-kloudnote-slim",
+      "penstar-enote-mini",
       "penstar-enote",
-      "bookeen-nota",
       "boox-palma",
       "boox-go-103"
     ],
@@ -15566,9 +16654,9 @@
     "rating": 0.686,
     "similar": [
       "meebook-m6",
+      "meebook-e6",
       "meebook-p6",
       "nook-glowlight-4-plus",
-      "nook-glowlight-plus-78",
       "boox-go-103",
       "boox-page"
     ],
@@ -15854,10 +16942,10 @@
     ],
     "rating": 0.587,
     "similar": [
+      "veidoo-e60",
       "veidoo-e5",
       "meebook-m6",
       "bigme-b6-bw",
-      "boox-poke-5",
       "pocketbook-verse-pro",
       "boox-page"
     ],
@@ -16908,10 +17996,10 @@
     ],
     "rating": 0.537,
     "similar": [
+      "veidoo-e60",
       "bigme-read",
       "bemi-cognita-tab-5",
       "nook-glowlight-4-plus",
-      "boox-poke-5",
       "pocketbook-verse-pro",
       "boox-page"
     ],
@@ -17494,8 +18582,8 @@
       "bigme-guoyue-k3-color",
       "bigme-inknote-color",
       "bigme-inknote-color-lite",
-      "boox-tab-mini-c",
       "boox-note-air-4-c",
+      "boox-tab-mini-c",
       "boox-tab-ultra-c-pro"
     ],
     "pros": [
@@ -17772,9 +18860,9 @@
     "rating": 0.604,
     "similar": [
       "meebook-p6",
+      "meebook-e6",
       "meebook-m7",
       "boox-poke-5",
-      "boox-poke-4-lite",
       "pocketbook-verse-pro",
       "boox-page"
     ],
@@ -17971,9 +19059,9 @@
     ],
     "rating": 0.61,
     "similar": [
+      "bigme-b10-bw",
       "bigme-inknote-color",
       "bigme-guoyue-k3-color",
-      "bigme-inknote-color-lite",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro",
       "huion-ink-eb1010"
@@ -19066,7 +20154,7 @@
       "boox-note-5",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro",
-      "bigme-b1051"
+      "penstar-enote-pro-bw"
     ],
     "pros": [
       {
@@ -19639,8 +20727,8 @@
     "similar": [
       "meebook-m6",
       "boox-poke-4-lite",
+      "meebook-e6",
       "meebook-m7",
-      "boox-poke-5",
       "pocketbook-verse-pro",
       "boox-page"
     ],
@@ -21836,7 +22924,7 @@
       "boox-note-air-2-plus",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro",
-      "bigme-b1051"
+      "penstar-enote-pro-bw"
     ],
     "pros": [
       {
@@ -22327,9 +23415,9 @@
     "rating": 0.709,
     "similar": [
       "dasung-not-ereader-103",
+      "minimal-phone-1",
       "boox-nova-3-color",
       "boox-tab-mini-c",
-      "bigme-s6-color",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro"
     ],
@@ -22813,8 +23901,8 @@
     "similar": [
       "bigme-inknote",
       "huion-ink-eb1010",
+      "bigme-b10-bw",
       "bigme-b1051c-lite",
-      "bigme-b1051c",
       "boox-note-air-4-c",
       "boox-tab-ultra-c-pro"
     ],
@@ -23298,9 +24386,9 @@
     "rating": 0.536,
     "similar": [
       "mobiscribe-wave-bw",
+      "penstar-enote-mini",
       "penstar-enote",
       "mobiscribe-wave-color",
-      "mobiscribe-wave-color-3",
       "remarkable-2",
       "boox-go-103"
     ],
