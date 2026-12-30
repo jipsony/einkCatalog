@@ -1,5 +1,98 @@
 [
   {
+    "id": "xteink-x4-ultra",
+    "brand": "Xteink",
+    "name": "Xteink X4 Ultra",
+    "fullName": "Xteink X4 Ultra",
+    "releaseDate": "2027 / 02",
+    "price": "?",
+    "screenSize": 4.5,
+    "resolution": "688 x 1144",
+    "screenType": "E Ink",
+    "operatingSystem": "Custom",
+    "androidVersion": null,
+    "dimensions": "69 x 111 x ?",
+    "weight": "?",
+    "cpu": "0.32 GHz | 2 cores",
+    "storage": "?",
+    "ram": "16 MB",
+    "battery": "?",
+    "aspectRatio": "~3:5",
+    "screenLight": true,
+    "warmLight": true,
+    "colorDisplay": false,
+    "darkMode": true,
+    "wifi": true,
+    "bluetooth": true,
+    "sdCard": true,
+    "usbc": true,
+    "mobileData": false,
+    "speakers": false,
+    "microphone": "?",
+    "browser": false,
+    "textToSpeech": "?",
+    "waterproof": "?",
+    "touchscreen": true,
+    "pageTurnButtons": true,
+    "automaticRotation": "?",
+    "stylusSupport": false,
+    "audioOutput": false,
+    "wirelessCharging": false,
+    "cloudStorage": false,
+    "email": false,
+    "availability": "Upcoming",
+    "bookStore": false,
+    "libby": false,
+    "dimensionsH": 111,
+    "dimensionsL": 69,
+    "dimensionsW": " ?",
+    "pixelDensity": 297,
+    "wifiVersion": "No WiFi",
+    "bluetoothVersion": "No Bluetooth",
+    "showInacurracyDisclaimer": true,
+    "priceCategory": "?",
+    "sizeCategory": "Compact",
+    "categories": [
+      "?",
+      "Compact",
+      "For Reading"
+    ],
+    "rating": 0.524,
+    "similar": [
+      "xteink-x4-classic",
+      "xteink-x4-pro",
+      "xteink-x4",
+      "xteink-x3",
+      "boox-picco",
+      "kindle-2024"
+    ],
+    "pros": [
+      {
+        "text": "Physical page turn buttons"
+      },
+      {
+        "text": "Expandable storage via SD card"
+      },
+      {
+        "text": "Small form factor makes it very portable"
+      },
+      {
+        "text": "Front light lets you read comfortably in the dark"
+      },
+      {
+        "text": "Bluetooth support enables connecting accessories"
+      },
+      {
+        "text": "WiFi support makes it easier to access your content"
+      }
+    ],
+    "cons": [
+      {
+        "text": "4.5\" screen may be too small for some"
+      }
+    ]
+  },
+  {
     "id": "viwoods-aipaper-pro",
     "brand": "Viwoods",
     "name": "Viwoods AiPaper Pro",
@@ -487,99 +580,6 @@
       },
       {
         "text": "No touchscreen, navigation relies entirely on physical buttons"
-      }
-    ]
-  },
-  {
-    "id": "xteink-x4-ultra",
-    "brand": "Xteink",
-    "name": "Xteink X4 Ultra",
-    "fullName": "Xteink X4 Ultra",
-    "releaseDate": "?",
-    "price": "?",
-    "screenSize": 4.5,
-    "resolution": "688 x 1144",
-    "screenType": "E Ink",
-    "operatingSystem": "Custom",
-    "androidVersion": null,
-    "dimensions": "69 x 111 x ?",
-    "weight": "?",
-    "cpu": "0.32 GHz | 2 cores",
-    "storage": "?",
-    "ram": "16 MB",
-    "battery": "?",
-    "aspectRatio": "~3:5",
-    "screenLight": true,
-    "warmLight": true,
-    "colorDisplay": false,
-    "darkMode": true,
-    "wifi": true,
-    "bluetooth": true,
-    "sdCard": true,
-    "usbc": true,
-    "mobileData": false,
-    "speakers": false,
-    "microphone": "?",
-    "browser": false,
-    "textToSpeech": "?",
-    "waterproof": "?",
-    "touchscreen": true,
-    "pageTurnButtons": true,
-    "automaticRotation": "?",
-    "stylusSupport": false,
-    "audioOutput": false,
-    "wirelessCharging": false,
-    "cloudStorage": false,
-    "email": false,
-    "availability": "Upcoming",
-    "bookStore": false,
-    "libby": false,
-    "dimensionsH": 111,
-    "dimensionsL": 69,
-    "dimensionsW": " ?",
-    "pixelDensity": 297,
-    "wifiVersion": "No WiFi",
-    "bluetoothVersion": "No Bluetooth",
-    "showInacurracyDisclaimer": true,
-    "priceCategory": "?",
-    "sizeCategory": "Compact",
-    "categories": [
-      "?",
-      "Compact",
-      "For Reading"
-    ],
-    "rating": 0.524,
-    "similar": [
-      "xteink-x4-classic",
-      "xteink-x4-pro",
-      "xteink-x4",
-      "xteink-x3",
-      "boox-picco",
-      "kindle-2024"
-    ],
-    "pros": [
-      {
-        "text": "Physical page turn buttons"
-      },
-      {
-        "text": "Expandable storage via SD card"
-      },
-      {
-        "text": "Small form factor makes it very portable"
-      },
-      {
-        "text": "Front light lets you read comfortably in the dark"
-      },
-      {
-        "text": "Bluetooth support enables connecting accessories"
-      },
-      {
-        "text": "WiFi support makes it easier to access your content"
-      }
-    ],
-    "cons": [
-      {
-        "text": "4.5\" screen may be too small for some"
       }
     ]
   },
@@ -8903,9 +8903,9 @@
       "metalio-e-ink-4-plus",
       "xteink-x4-classic",
       "xteink-x4-pro",
-      "boox-picco",
-      "xteink-x4",
-      "kindle-2024"
+      "xteink-x4-ultra",
+      "kindle-2024",
+      "xteink-x4"
     ],
     "pros": [
       {

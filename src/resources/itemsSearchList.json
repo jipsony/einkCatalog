@@ -1,6 +1,11 @@
 {
   "unsorted": [
     {
+      "id": "xteink-x4-ultra",
+      "fullName": "Xteink X4 Ultra",
+      "s": "Upcoming"
+    },
+    {
       "id": "viwoods-aipaper-pro",
       "fullName": "Viwoods AiPaper Pro",
       "s": "Upcoming"
@@ -23,11 +28,6 @@
     {
       "id": "penstar-enote-mini",
       "fullName": "Penstar eNote Mini",
-      "s": "Upcoming"
-    },
-    {
-      "id": "xteink-x4-ultra",
-      "fullName": "Xteink X4 Ultra",
       "s": "Upcoming"
     },
     {
@@ -1481,6 +1481,14 @@
       "s": "2007"
     },
     {
+      "id": "Xteink",
+      "fullName": "Xteink",
+      "specialType": "link",
+      "link": "/e-readers/brands/Xteink",
+      "prefix": "Brand",
+      "icon": "fa-building"
+    },
+    {
       "id": "Viwoods",
       "fullName": "Viwoods",
       "specialType": "link",
@@ -1501,14 +1509,6 @@
       "fullName": "Penstar",
       "specialType": "link",
       "link": "/e-readers/brands/Penstar",
-      "prefix": "Brand",
-      "icon": "fa-building"
-    },
-    {
-      "id": "Xteink",
-      "fullName": "Xteink",
-      "specialType": "link",
-      "link": "/e-readers/brands/Xteink",
       "prefix": "Brand",
       "icon": "fa-building"
     },
