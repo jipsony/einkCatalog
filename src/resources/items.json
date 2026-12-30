@@ -502,7 +502,7 @@
     "screenType": "E Ink",
     "operatingSystem": "Custom",
     "androidVersion": null,
-    "dimensions": "69 x 112 x 5.9",
+    "dimensions": "69 x 111 x ?",
     "weight": "?",
     "cpu": "0.32 GHz | 3 cores",
     "storage": "32 MB",
@@ -518,7 +518,7 @@
     "sdCard": true,
     "usbc": true,
     "mobileData": false,
-    "speakers": "?",
+    "speakers": false,
     "microphone": "?",
     "browser": false,
     "textToSpeech": "?",
@@ -527,16 +527,16 @@
     "pageTurnButtons": true,
     "automaticRotation": "?",
     "stylusSupport": false,
-    "audioOutput": "?",
-    "wirelessCharging": "?",
+    "audioOutput": false,
+    "wirelessCharging": false,
     "cloudStorage": false,
     "email": false,
     "availability": "Upcoming",
     "bookStore": false,
     "libby": false,
-    "dimensionsH": 112,
+    "dimensionsH": 111,
     "dimensionsL": 69,
-    "dimensionsW": 5.9,
+    "dimensionsW": " ?",
     "pixelDensity": 297,
     "wifiVersion": "No WiFi",
     "bluetoothVersion": "No Bluetooth",
@@ -569,9 +569,6 @@
       },
       {
         "text": "Front light lets you read comfortably in the dark"
-      },
-      {
-        "text": "Slim design at only 5.9mm thick"
       },
       {
         "text": "Bluetooth support enables connecting accessories"
