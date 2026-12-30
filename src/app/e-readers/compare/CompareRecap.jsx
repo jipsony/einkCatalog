@@ -21,13 +21,14 @@ export default function CompareRecap(props) {
   const parseMemoryToMB = (memory) => {
     if (!memory) return null;
     const str = String(memory).trim();
-    const match = str.match(/([\d.]+)\s*(KB|MB|GB|TB)?/i);
+    const match = str.match(/([\d.]+)\s*(KB|MB|GB|TB|B)?/i);
     if (!match) return null;
     const value = parseFloat(match[1]);
     const unit = (match[2] || "MB").toUpperCase();
     if (unit === "TB") return value * 1024 * 1024;
     if (unit === "GB") return value * 1024;
     if (unit === "KB") return value / 1024;
+    if (unit === "B") return value / 1024 / 1024;
     return value;
   };
 
